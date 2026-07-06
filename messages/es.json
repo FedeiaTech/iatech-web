@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "services": "Servicios",
+    "lab": "Laboratorio",
+    "security": "Seguridad",
+    "contact": "Contacto",
+    "openAgent": "Iniciar consulta"
+  },
+  "hero": {
+    "badge": "Sistemas Autónomos",
+    "title": "Automatización con Propósito",
+    "subtitle": "Transformamos infraestructura manual en sistemas autónomos. IA Local, workflows inteligentes y software que escala con tu negocio.",
+    "cta": "Iniciar consulta",
+    "ctaSecondary": "Ver proyectos"
+  },
+  "services": {
+    "title": "Servicios",
+    "subtitle": "Soluciones técnicas para operaciones que escalan.",
+    "aiLocal": {
+      "title": "AI Local Deployment",
+      "desc": "Privacidad absoluta. Modelos de lenguaje ejecutándose en tu infraestructura — sin datos en la nube."
+    },
+    "automation": {
+      "title": "Workflow Automation",
+      "desc": "Integración de n8n y APIs para conectar sistemas dispares. Lo que parece imposible, sistematizado."
+    },
+    "software": {
+      "title": "Custom Business Engines",
+      "desc": "Software a medida en Next.js y Java que evoluciona con la operación, no contra ella."
+    },
+    "consulting": {
+      "title": "Consultoría Técnica",
+      "desc": "Evaluación de stack, arquitectura de agentes y hoja de ruta de implementación de IA."
+    },
+    "security": {
+      "title": "Seguridad & Soberanía",
+      "desc": "Infraestructura diseñada para que el control de los datos nunca salga de tu organización."
+    },
+    "store": {
+      "title": "Omni Tech Store",
+      "desc": "Catálogo de hardware con la firma de IA Tech: componentes, periféricos, almacenamiento y monitores. Consultas y compra directa por WhatsApp."
+    }
+  },
+  "lab": {
+    "title": "Laboratorio",
+    "subtitle": "Proyectos en producción y herramientas open source.",
+    "all": "Todos",
+    "ai": "IA",
+    "automation": "Automatización",
+    "tools": "Herramientas"
+  },
+  "security": {
+    "title": "Seguridad",
+    "subtitle": "Practicamos lo que predicamos.",
+    "headers": "HTTP Headers A+",
+    "noLogs": "Sin logs de conversación",
+    "rls": "Row Level Security en datos",
+    "rateLimit": "Rate limiting en tiempo real"
+  },
+  "agent": {
+    "title": "Iatech Sentinel",
+    "subtitle": "Consultor técnico de IA Tech",
+    "placeholder": "¿En qué puedo ayudarte?",
+    "typing": "Sentinel está analizando...",
+    "maintenance": "Sentinel está en mantenimiento. Escríbenos directamente.",
+    "rateLimit": "Demasiadas consultas. Intenta en {seconds} segundos."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Privacidad",
+    "security": "Seguridad"
+  }
+}

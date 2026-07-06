@@ -1,0 +1,21 @@
+import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
+
+const nextConfig: NextConfig = {
+  reactCompiler: true,
+  images: {
+    formats: ["image/avif", "image/webp"],
+  },
+  experimental: {
+    serverActions: {
+      allowedOrigins: [
+        "localhost:3000",
+        process.env.NEXT_PUBLIC_SITE_URL ?? "",
+      ].filter(Boolean),
+    },
+  },
+};
+
+export default withNextIntl(nextConfig);

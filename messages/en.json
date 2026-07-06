@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "services": "Services",
+    "lab": "Lab",
+    "security": "Security",
+    "contact": "Contact",
+    "openAgent": "Start consultation"
+  },
+  "hero": {
+    "badge": "Autonomous Systems",
+    "title": "Automation with Purpose",
+    "subtitle": "We transform manual infrastructure into autonomous systems. Local AI, intelligent workflows and software that scales with your business.",
+    "cta": "Start consultation",
+    "ctaSecondary": "View projects"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Technical solutions for operations that scale.",
+    "aiLocal": {
+      "title": "AI Local Deployment",
+      "desc": "Absolute privacy. Language models running on your infrastructure — no data in the cloud."
+    },
+    "automation": {
+      "title": "Workflow Automation",
+      "desc": "n8n and API integration to connect disparate systems. What seems impossible, systematized."
+    },
+    "software": {
+      "title": "Custom Business Engines",
+      "desc": "Bespoke software in Next.js and Java that evolves with the operation, not against it."
+    },
+    "consulting": {
+      "title": "Technical Consulting",
+      "desc": "Stack evaluation, agent architecture and AI implementation roadmap."
+    },
+    "security": {
+      "title": "Security & Sovereignty",
+      "desc": "Infrastructure designed so that data control never leaves your organization."
+    },
+    "store": {
+      "title": "Omni Tech Store",
+      "desc": "Hardware catalog signed by IA Tech: components, peripherals, storage and monitors. Inquiries and direct purchase via WhatsApp."
+    }
+  },
+  "lab": {
+    "title": "Lab",
+    "subtitle": "Production projects and open source tools.",
+    "all": "All",
+    "ai": "AI",
+    "automation": "Automation",
+    "tools": "Tools"
+  },
+  "security": {
+    "title": "Security",
+    "subtitle": "We practice what we preach.",
+    "headers": "HTTP Headers A+",
+    "noLogs": "No conversation logs",
+    "rls": "Row Level Security on data",
+    "rateLimit": "Real-time rate limiting"
+  },
+  "agent": {
+    "title": "Iatech Sentinel",
+    "subtitle": "IA Tech technical consultant",
+    "placeholder": "How can I help you?",
+    "typing": "Sentinel is analyzing...",
+    "maintenance": "Sentinel is under maintenance. Contact us directly.",
+    "rateLimit": "Too many requests. Try again in {seconds} seconds."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
+    "security": "Security"
+  }
+}
