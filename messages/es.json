@@ -1,73 +1,112 @@
 {
+  "meta": {
+    "title": "IA Tech | Software y automatización para comercios y pymes",
+    "description": "Puntos de venta, tiendas online, apps y automatización para comercios y pymes. Conoce los sistemas que ya construimos."
+  },
+  "common": {
+    "skip": "Saltar al contenido",
+    "openMenu": "Abrir menú",
+    "switchLanguage": "EN",
+    "switchLanguageLabel": "View in English"
+  },
   "nav": {
     "services": "Servicios",
-    "lab": "Laboratorio",
+    "projects": "Proyectos",
     "security": "Seguridad",
     "contact": "Contacto",
-    "openAgent": "Iniciar consulta"
+    "openAgent": "Consultar",
+    "palette": "Buscar en la página",
+    "paletteNavigate": "Navegar",
+    "paletteAgent": "Asistente",
+    "paletteEmpty": "Sin resultados",
+    "roi": "Calcular ahorro",
+    "stack": "Elegir tecnología",
+    "lead": "Consulta inicial"
   },
   "hero": {
-    "badge": "Sistemas Autónomos",
-    "title": "Automatización con Propósito",
-    "subtitle": "Transformamos infraestructura manual en sistemas autónomos. IA Local, workflows inteligentes y software que escala con tu negocio.",
-    "cta": "Iniciar consulta",
-    "ctaSecondary": "Ver proyectos"
+    "badge": "Software para comercios y pymes",
+    "title": "Tu negocio en un solo sistema",
+    "subtitle": "Conectamos el mostrador, la tienda online y los envíos para que no tengas que cargar lo mismo dos veces. Lo hicimos primero para nuestra propia ferretería.",
+    "cta": "Contar mi caso",
+    "ctaSecondary": "Ver proyectos",
+    "flowTitle": "Ejemplo: una venta en Ferremática",
+    "flow1": "Se cobra en el mostrador",
+    "flow2": "Baja el stock en el punto de venta",
+    "flow3": "La tienda online recibe el stock nuevo",
+    "flow4": "El cadete ve el envío en su celular",
+    "flowEnd": "Los precios y el stock se cargan una vez"
   },
   "services": {
     "title": "Servicios",
-    "subtitle": "Soluciones técnicas para operaciones que escalan.",
-    "aiLocal": {
-      "title": "AI Local Deployment",
-      "desc": "Privacidad absoluta. Modelos de lenguaje ejecutándose en tu infraestructura — sin datos en la nube."
-    },
-    "automation": {
-      "title": "Workflow Automation",
-      "desc": "Integración de n8n y APIs para conectar sistemas dispares. Lo que parece imposible, sistematizado."
+    "subtitle": "Qué podemos hacer por tu negocio",
+    "cta": "Consultar",
+    "retail": {
+      "title": "Sistemas para comercios",
+      "desc": "Punto de venta, stock, tienda online y envíos. Puedes empezar por uno y sumar el resto cuando lo necesites."
     },
     "software": {
-      "title": "Custom Business Engines",
-      "desc": "Software a medida en Next.js y Java que evoluciona con la operación, no contra ella."
+      "title": "Software a medida",
+      "desc": "Programas de escritorio, sitios web y apps para celular cuando lo que se vende hecho no encaja con tu forma de trabajar."
+    },
+    "automation": {
+      "title": "Automatización e IA",
+      "desc": "Conectamos las herramientas que ya usas para quitarte tareas repetidas. Si tus datos no pueden salir de la empresa, la IA puede funcionar en tus equipos."
     },
     "consulting": {
-      "title": "Consultoría Técnica",
-      "desc": "Evaluación de stack, arquitectura de agentes y hoja de ruta de implementación de IA."
-    },
-    "security": {
-      "title": "Seguridad & Soberanía",
-      "desc": "Infraestructura diseñada para que el control de los datos nunca salga de tu organización."
-    },
-    "store": {
-      "title": "Omni Tech Store",
-      "desc": "Catálogo de hardware con la firma de IA Tech: componentes, periféricos, almacenamiento y monitores. Consultas y compra directa por WhatsApp."
+      "title": "Consultoría técnica",
+      "desc": "Revisamos cómo trabajas hoy y te decimos qué conviene automatizar primero, con qué herramientas y qué es mejor dejar como está."
     }
   },
-  "lab": {
-    "title": "Laboratorio",
-    "subtitle": "Proyectos en producción y herramientas open source.",
-    "all": "Todos",
-    "ai": "IA",
-    "automation": "Automatización",
-    "tools": "Herramientas"
+  "projects": {
+    "title": "Proyectos",
+    "subtitle": "Sistemas que construimos",
+    "featuredLabel": "Caso principal",
+    "featuredDesc": "Nuestra ferretería tiene tres sistemas propios conectados entre sí. Es el mismo modelo que adaptamos a otros comercios.",
+    "posTitle": "Punto de venta",
+    "posDesc": "Cobra y controla el stock aunque se corte internet. Después actualiza la tienda.",
+    "shopTitle": "Tienda online",
+    "shopDesc": "Catálogo con precios y stock del local, carrito y seguimiento de pedidos.",
+    "deliveryTitle": "App de envíos",
+    "deliveryDesc": "Reparte los pedidos entre los cadetes, con mapa y control de cobros.",
+    "visitShop": "Visitar la tienda",
+    "moreTitle": "Otros productos",
+    "jfx": "Gestión comercial para pymes: ventas, stock, reportes y tickets en PDF. Funciona sin internet.",
+    "conidia": "Programa de escritorio para trabajar con varios agentes de IA a la vez y revisar lo que hace cada uno.",
+    "organyzer": "Tableros compartidos para equipos, con notas, tareas y tablas que se actualizan al instante. Se instala en el celular.",
+    "homegym": "App de entrenamiento en casa, sin publicidad y con ejercicios animados. Funciona sin internet.",
+    "linkCode": "Ver el código",
+    "linkApp": "Abrir la app",
+    "linkDownload": "Descargar para Android",
+    "linkAsk": "Pedir una demostración"
   },
   "security": {
     "title": "Seguridad",
-    "subtitle": "Practicamos lo que predicamos.",
-    "headers": "HTTP Headers A+",
-    "noLogs": "Sin logs de conversación",
-    "rls": "Row Level Security en datos",
-    "rateLimit": "Rate limiting en tiempo real"
+    "subtitle": "Cómo cuidamos los datos",
+    "permissionsTitle": "Permisos por rol",
+    "permissionsDesc": "Cada persona entra con su usuario. Un cajero o un cadete no tiene el mismo acceso que el dueño.",
+    "offlineTitle": "Copia local",
+    "offlineDesc": "El punto de venta guarda los datos en tu computadora, sigue cobrando sin conexión y permite hacer copias de seguridad.",
+    "privacyTitle": "IA según tus datos",
+    "privacyDesc": "Antes de usar IA definimos contigo qué información puede salir a un servicio externo y cuál tiene que quedarse en tus equipos."
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "Cuéntanos qué quieres resolver",
+    "desc": "Escríbenos a qué se dedica tu negocio y qué tarea te quita más tiempo. Con eso alcanza para empezar.",
+    "button": "Escribir un email",
+    "mailSubject": "Consulta desde la web"
   },
   "agent": {
     "title": "Iatech Sentinel",
-    "subtitle": "Consultor técnico de IA Tech",
+    "subtitle": "Asistente de IA Tech",
+    "privacy": "Usa un servicio de IA externo. No compartas datos sensibles.",
     "placeholder": "¿En qué puedo ayudarte?",
-    "typing": "Sentinel está analizando...",
-    "maintenance": "Sentinel está en mantenimiento. Escríbenos directamente.",
+    "typing": "Sentinel está escribiendo...",
+    "maintenance": "Sentinel no está disponible. Escríbenos a iatechsoftware@gmail.com.",
     "rateLimit": "Demasiadas consultas. Intenta en {seconds} segundos."
   },
   "footer": {
-    "rights": "Todos los derechos reservados.",
-    "privacy": "Privacidad",
-    "security": "Seguridad"
+    "tagline": "Software y automatización para comercios y pymes.",
+    "rights": "Todos los derechos reservados."
   }
 }

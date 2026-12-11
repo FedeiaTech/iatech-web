@@ -2,11 +2,13 @@
 
 import { useState } from "react";
 import dynamic from "next/dynamic";
+import { SENTINEL_ENABLED } from "@/lib/contact";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
 import Services from "@/components/sections/Services";
-import Lab from "@/components/sections/Lab";
+import Projects from "@/components/sections/Projects";
+import Contact from "@/components/sections/Contact";
 import SecuritySection from "@/components/sections/SecuritySection";
 
 const SentinelChat = dynamic(() => import("@/components/agent/SentinelChat"), {
@@ -23,6 +25,10 @@ export default function HomePage() {
   const [activeSkill, setActiveSkill] = useState<string | undefined>();
 
   function openAgent(skill?: string) {
+    if (!SENTINEL_ENABLED) {
+      document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
     setActiveSkill(skill);
     setAgentOpen(true);
   }
@@ -37,17 +43,20 @@ export default function HomePage() {
 
       <Navbar onOpenAgent={openAgent} />
       <main id="main-content">
-        <Hero onOpenAgent={openAgent} />
+        <Hero onOpenAgent={() => openAgent()} />
         <Services onOpenAgent={openAgent} />
+        <Projects />
         <SecuritySection />
-        <Lab />
+        <Contact />
       </main>
       <Footer />
-      <SentinelChat
-        open={agentOpen}
-        onClose={() => setAgentOpen(false)}
-        initialSkill={activeSkill}
-      />
+      {SENTINEL_ENABLED && (
+        <SentinelChat
+          open={agentOpen}
+          onClose={() => setAgentOpen(false)}
+          initialSkill={activeSkill}
+        />
+      )}
     </>
   );
 }

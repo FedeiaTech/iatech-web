@@ -5,10 +5,10 @@ export const runtime = "edge";
 
 export async function GET(request: NextRequest) {
   const { searchParams } = request.nextUrl;
-  const title = searchParams.get("title") ?? "IA Tech — Automatización con Propósito";
+  const title = searchParams.get("title") ?? "IA Tech";
   const subtitle =
     searchParams.get("subtitle") ??
-    "Transformamos infraestructura manual en sistemas autónomos.";
+    "Software y automatización para comercios y pymes.";
 
   return new ImageResponse(
     (
@@ -109,7 +109,7 @@ export async function GET(request: NextRequest) {
             fontFamily: "monospace",
           }}
         >
-          iatech.dev
+          IA Tech
         </div>
       </div>
     ),

@@ -125,19 +125,15 @@ export const sentinelTools = {
           ? "medium"
           : "low";
 
-      const calLink =
-        process.env.NEXT_PUBLIC_CAL_LINK ?? "iatech/consulta-inicial";
-
       return {
         problem_type,
         budget_monthly,
         urgency_days,
         priority,
-        cal_link: calLink,
         message:
           priority === "high"
-            ? "Excelente — tu caso es candidato para implementación express. Agenda una sesión técnica ahora."
-            : "Tu caso encaja con nuestras soluciones estándar. Agenda una consulta para definir el roadmap.",
+            ? "Tu caso es prioritario. Escríbenos para coordinar una consulta."
+            : "Escríbenos para revisar tu caso y definir los próximos pasos.",
       };
     },
   }),

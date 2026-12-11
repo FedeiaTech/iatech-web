@@ -18,11 +18,10 @@ const SKILL_PROMPTS: Record<string, string> = {
   roi: "Quiero calcular el ROI de automatizar mis procesos manuales.",
   stack: "Necesito recomendación de stack tecnológico según mis prioridades.",
   lead: "Me interesa una consulta técnica con IA Tech.",
-  aiLocal: "Quiero saber más sobre implementación de IA local.",
-  automation: "Quiero automatizar mis flujos de trabajo con n8n.",
+  retail: "Quiero un sistema para mi comercio.",
+  automation: "Quiero automatizar tareas de mi negocio.",
   software: "Necesito desarrollo de software a medida.",
   consulting: "Busco consultoría técnica.",
-  security: "Quiero saber cómo IA Tech maneja la seguridad de los datos.",
 };
 
 const QUICK_PROMPTS = [
@@ -166,7 +165,7 @@ export default function SentinelChat({
                 <div className="text-white font-medium text-sm">{t("title")}</div>
                 <div className="text-gray-600 text-xs flex items-center gap-1">
                   <Shield size={10} />
-                  {t("subtitle")} — Sin logs de conversación
+                  {t("subtitle")}
                 </div>
               </div>
               <button
@@ -255,8 +254,8 @@ export default function SentinelChat({
                   <Send size={14} />
                 </button>
               </div>
-              <p className="text-center text-xs text-gray-700 mt-2">
-                Las conversaciones no se almacenan
+              <p className="text-center text-xs text-gray-400 mt-2">
+                {t("privacy")}
               </p>
             </div>
           </motion.div>

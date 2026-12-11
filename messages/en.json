@@ -1,73 +1,112 @@
 {
+  "meta": {
+    "title": "IA Tech | Software and automation for shops and small businesses",
+    "description": "Point of sale, online stores, apps and automation for shops and small businesses. See the systems we have already built."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "openMenu": "Open menu",
+    "switchLanguage": "ES",
+    "switchLanguageLabel": "Ver en español"
+  },
   "nav": {
     "services": "Services",
-    "lab": "Lab",
+    "projects": "Projects",
     "security": "Security",
     "contact": "Contact",
-    "openAgent": "Start consultation"
+    "openAgent": "Get in touch",
+    "palette": "Search this page",
+    "paletteNavigate": "Go to",
+    "paletteAgent": "Assistant",
+    "paletteEmpty": "No results",
+    "roi": "Estimate savings",
+    "stack": "Choose technology",
+    "lead": "First consultation"
   },
   "hero": {
-    "badge": "Autonomous Systems",
-    "title": "Automation with Purpose",
-    "subtitle": "We transform manual infrastructure into autonomous systems. Local AI, intelligent workflows and software that scales with your business.",
-    "cta": "Start consultation",
-    "ctaSecondary": "View projects"
+    "badge": "Software for shops and small businesses",
+    "title": "Your business in one system",
+    "subtitle": "We connect your counter, online store and deliveries so you never enter the same data twice. We built it first for our own hardware store.",
+    "cta": "Tell us your case",
+    "ctaSecondary": "View projects",
+    "flowTitle": "Example: a sale at Ferremática",
+    "flow1": "The sale is charged at the counter",
+    "flow2": "Stock goes down in the point of sale",
+    "flow3": "The online store gets the new stock",
+    "flow4": "The courier sees the delivery on their phone",
+    "flowEnd": "Prices and stock are entered once"
   },
   "services": {
     "title": "Services",
-    "subtitle": "Technical solutions for operations that scale.",
-    "aiLocal": {
-      "title": "AI Local Deployment",
-      "desc": "Absolute privacy. Language models running on your infrastructure — no data in the cloud."
-    },
-    "automation": {
-      "title": "Workflow Automation",
-      "desc": "n8n and API integration to connect disparate systems. What seems impossible, systematized."
+    "subtitle": "What we can do for your business",
+    "cta": "Ask about this",
+    "retail": {
+      "title": "Systems for shops",
+      "desc": "Point of sale, stock, online store and deliveries. Start with one and add the rest when you need it."
     },
     "software": {
-      "title": "Custom Business Engines",
-      "desc": "Bespoke software in Next.js and Java that evolves with the operation, not against it."
+      "title": "Custom software",
+      "desc": "Desktop programs, websites and mobile apps for when off-the-shelf tools do not fit the way you work."
+    },
+    "automation": {
+      "title": "Automation and AI",
+      "desc": "We connect the tools you already use to remove repeated tasks. If your data cannot leave the company, the AI can run on your own machines."
     },
     "consulting": {
-      "title": "Technical Consulting",
-      "desc": "Stack evaluation, agent architecture and AI implementation roadmap."
-    },
-    "security": {
-      "title": "Security & Sovereignty",
-      "desc": "Infrastructure designed so that data control never leaves your organization."
-    },
-    "store": {
-      "title": "Omni Tech Store",
-      "desc": "Hardware catalog signed by IA Tech: components, peripherals, storage and monitors. Inquiries and direct purchase via WhatsApp."
+      "title": "Technical consulting",
+      "desc": "We look at how you work today and tell you what to automate first, which tools to use and what is better left alone."
     }
   },
-  "lab": {
-    "title": "Lab",
-    "subtitle": "Production projects and open source tools.",
-    "all": "All",
-    "ai": "AI",
-    "automation": "Automation",
-    "tools": "Tools"
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Systems we have built",
+    "featuredLabel": "Main case",
+    "featuredDesc": "Our hardware store has three connected systems of its own. It is the same model we adapt to other shops.",
+    "posTitle": "Point of sale",
+    "posDesc": "Charges sales and tracks stock even when the internet is down, then updates the store.",
+    "shopTitle": "Online store",
+    "shopDesc": "Catalog with the shop's prices and stock, cart and order tracking.",
+    "deliveryTitle": "Delivery app",
+    "deliveryDesc": "Assigns orders to couriers, with a map and payment tracking.",
+    "visitShop": "Visit the store",
+    "moreTitle": "Other products",
+    "jfx": "Business management for small companies: sales, stock, reports and PDF receipts. Works offline.",
+    "conidia": "Desktop program for working with several AI agents at once and reviewing what each one does.",
+    "organyzer": "Shared boards for teams, with notes, tasks and tables that update instantly. Installs on your phone.",
+    "homegym": "Home workout app with animated exercises and no ads. Works offline.",
+    "linkCode": "View the code",
+    "linkApp": "Open the app",
+    "linkDownload": "Download for Android",
+    "linkAsk": "Ask for a demo"
   },
   "security": {
     "title": "Security",
-    "subtitle": "We practice what we preach.",
-    "headers": "HTTP Headers A+",
-    "noLogs": "No conversation logs",
-    "rls": "Row Level Security on data",
-    "rateLimit": "Real-time rate limiting"
+    "subtitle": "How we look after data",
+    "permissionsTitle": "Permissions by role",
+    "permissionsDesc": "Each person signs in with their own account. A cashier or courier does not get the same access as the owner.",
+    "offlineTitle": "Local copy",
+    "offlineDesc": "The point of sale keeps data on your computer, keeps charging without a connection and lets you make backups.",
+    "privacyTitle": "AI that fits your data",
+    "privacyDesc": "Before using AI we agree with you on what can go to an external service and what has to stay on your machines."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Tell us what you want to solve",
+    "desc": "Write to us about what your business does and which task takes most of your time. That is enough to get started.",
+    "button": "Send an email",
+    "mailSubject": "Inquiry from the website"
   },
   "agent": {
     "title": "Iatech Sentinel",
-    "subtitle": "IA Tech technical consultant",
+    "subtitle": "IA Tech assistant",
+    "privacy": "Uses an external AI service. Do not share sensitive data.",
     "placeholder": "How can I help you?",
-    "typing": "Sentinel is analyzing...",
-    "maintenance": "Sentinel is under maintenance. Contact us directly.",
+    "typing": "Sentinel is typing...",
+    "maintenance": "Sentinel is unavailable. Write to iatechsoftware@gmail.com.",
     "rateLimit": "Too many requests. Try again in {seconds} seconds."
   },
   "footer": {
-    "rights": "All rights reserved.",
-    "privacy": "Privacy",
-    "security": "Security"
+    "tagline": "Software and automation for shops and small businesses.",
+    "rights": "All rights reserved."
   }
 }

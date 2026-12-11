@@ -1,13 +1,13 @@
 "use client";
 
-import { Calendar, Zap, Clock } from "lucide-react";
+import { Calendar, Mail, Zap, Clock } from "lucide-react";
+import { mailto } from "@/lib/contact";
 
 interface LeadData {
   problem_type: string;
   budget_monthly: number;
   urgency_days: number;
   priority: "high" | "medium" | "low";
-  cal_link: string;
   message: string;
 }
 
@@ -44,7 +44,7 @@ export default function LeadQualifier({ data }: { data: LeadData }) {
     >
       <div className={`flex items-center gap-2 ${config.color} text-sm font-medium`}>
         {config.icon}
-        Lead Qualifier — {config.label}
+        {config.label}
       </div>
 
       <p className="text-gray-300 text-sm">{data.message}</p>
@@ -65,29 +65,13 @@ export default function LeadQualifier({ data }: { data: LeadData }) {
         </div>
       </div>
 
-      {/* Cal.com CTA */}
-      <div className="pt-1">
-        <p className="text-xs text-gray-500 mb-3">
-          Agenda una sesión técnica de 30 min — sin compromiso.
-        </p>
-        <a
-          href={`https://cal.com/${data.cal_link}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl bg-[#00f5d4] text-black font-semibold text-sm hover:bg-[#00f5d4]/90 transition-all active:scale-95"
-        >
-          <Calendar size={15} />
-          Agendar consulta técnica
-        </a>
-        <div className="mt-2 rounded-xl overflow-hidden border border-white/[0.06]">
-          <iframe
-            src={`https://cal.com/${data.cal_link}?embed=true`}
-            className="w-full h-[400px]"
-            frameBorder="0"
-            title="Agendar consulta"
-          />
-        </div>
-      </div>
+      <a
+        href={mailto("Consulta técnica")}
+        className="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl bg-[#00f5d4] text-black font-semibold text-sm hover:bg-[#00f5d4]/90 transition-all active:scale-95"
+      >
+        <Mail size={15} />
+        Escribir a IA Tech
+      </a>
     </div>
   );
 }

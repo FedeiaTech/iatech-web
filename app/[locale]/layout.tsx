@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Orbitron, Space_Grotesk, Geist_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages } from "next-intl/server";
+import { getMessages, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { routing } from "@/i18n/routing";
@@ -22,38 +22,27 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: {
-    default: "IA Tech — Automatización con Propósito",
-    template: "%s | IA Tech",
-  },
-  description:
-    "Agencia de vanguardia en automatización de procesos, implementación de IA local y desarrollo de software robusto para PyMEs y profesionales.",
-  keywords: [
-    "automatización",
-    "IA local",
-    "Ollama",
-    "n8n",
-    "Next.js",
-    "desarrollo software",
-    "inteligencia artificial",
-  ],
-  openGraph: {
-    type: "website",
-    siteName: "IA Tech",
-    title: "IA Tech — Automatización con Propósito",
-    description:
-      "Transformamos infraestructura manual en sistemas autónomos.",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "IA Tech — Automatización con Propósito",
-  },
-  robots: {
-    index: process.env.NODE_ENV === "production",
-    follow: process.env.NODE_ENV === "production",
-  },
-};
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+
+  const t = await getTranslations({ locale, namespace: "meta" });
+  const title = t("title");
+  const description = t("description");
+  const isProduction = process.env.NODE_ENV === "production";
+
+  return {
+    title,
+    description,
+    openGraph: { type: "website", siteName: "IA Tech", title, description, locale },
+    twitter: { card: "summary", title, description },
+    robots: { index: isProduction, follow: isProduction },
+  };
+}
 
 export default async function LocaleLayout({
   children,
@@ -66,6 +55,7 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
 
   const messages = await getMessages();
+  const t = await getTranslations({ locale, namespace: "common" });
 
   return (
     <html
@@ -74,7 +64,7 @@ export default async function LocaleLayout({
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <a href="#main-content" className="skip-nav">
-          Saltar al contenido
+          {t("skip")}
         </a>
         <NextIntlClientProvider messages={messages}>
           {children}

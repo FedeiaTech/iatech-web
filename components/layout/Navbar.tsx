@@ -1,12 +1,14 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { SENTINEL_ENABLED } from "@/lib/contact";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Command,
   Bot,
-  FlaskConical,
+  FolderKanban,
+  MessageSquare,
   Shield,
   Mail,
   Menu,
@@ -26,15 +28,19 @@ interface NavItem {
   icon: React.ReactNode;
 }
 
-const PALETTE_COMMANDS = [
-  { id: "services", icon: <Layers size={16} />, section: "Navegar" },
-  { id: "lab", icon: <FlaskConical size={16} />, section: "Navegar" },
-  { id: "security", icon: <Shield size={16} />, section: "Navegar" },
-  { id: "contact", icon: <Mail size={16} />, section: "Navegar" },
-  { id: "roi", label: "ROI Calculator", icon: <Calculator size={16} />, section: "Agente Sentinel" },
-  { id: "stack", label: "Stack Advisor", icon: <Zap size={16} />, section: "Agente Sentinel" },
-  { id: "lead", label: "Consulta inicial", icon: <Bot size={16} />, section: "Agente Sentinel" },
+const ALL_COMMANDS = [
+  { id: "services", icon: <Layers size={16} />, section: "paletteNavigate" },
+  { id: "projects", icon: <FolderKanban size={16} />, section: "paletteNavigate" },
+  { id: "security", icon: <Shield size={16} />, section: "paletteNavigate" },
+  { id: "contact", icon: <Mail size={16} />, section: "paletteNavigate" },
+  { id: "roi", icon: <Calculator size={16} />, section: "paletteAgent" },
+  { id: "stack", icon: <Zap size={16} />, section: "paletteAgent" },
+  { id: "lead", icon: <Bot size={16} />, section: "paletteAgent" },
 ];
+
+const PALETTE_COMMANDS = SENTINEL_ENABLED
+  ? ALL_COMMANDS
+  : ALL_COMMANDS.filter((cmd) => cmd.section !== "paletteAgent");
 
 export default function Navbar({
   onOpenAgent,
@@ -42,6 +48,9 @@ export default function Navbar({
   onOpenAgent?: (skill?: string) => void;
 }) {
   const t = useTranslations("nav");
+  const tCommon = useTranslations("common");
+  const locale = useLocale();
+  const otherLocale = locale === "es" ? "en" : "es";
   const [isOpen, setIsOpen] = useState(false);
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -71,15 +80,16 @@ export default function Navbar({
 
   const navItems: NavItem[] = [
     { label: t("services"), href: "#services", icon: <Layers size={14} /> },
-    { label: t("lab"), href: "#lab", icon: <FlaskConical size={14} /> },
+    { label: t("projects"), href: "#projects", icon: <FolderKanban size={14} /> },
     { label: t("security"), href: "#security", icon: <Shield size={14} /> },
+    { label: t("contact"), href: "#contact", icon: <Mail size={14} /> },
   ];
 
   const filtered = PALETTE_COMMANDS.filter((cmd) =>
-    (cmd.label ?? cmd.id).toLowerCase().includes(query.toLowerCase())
+    t(cmd.id).toLowerCase().includes(query.toLowerCase())
   );
 
-  const grouped = filtered.reduce<Record<string, typeof PALETTE_COMMANDS>>(
+  const grouped = filtered.reduce<Record<string, typeof ALL_COMMANDS>>(
     (acc, cmd) => {
       if (!acc[cmd.section]) acc[cmd.section] = [];
       acc[cmd.section].push(cmd);
@@ -88,9 +98,9 @@ export default function Navbar({
     {}
   );
 
-  function handlePaletteSelect(cmd: (typeof PALETTE_COMMANDS)[0]) {
+  function handlePaletteSelect(cmd: (typeof ALL_COMMANDS)[0]) {
     setPaletteOpen(false);
-    if (cmd.section === "Agente Sentinel") {
+    if (cmd.section === "paletteAgent") {
       onOpenAgent?.(cmd.id);
     } else {
       const el = document.getElementById(cmd.id);
@@ -109,7 +119,7 @@ export default function Navbar({
       >
         <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           {/* Logo */}
-          <a href="/" className="flex items-center gap-2 group">
+          <a href={`/${locale}`} className="flex items-center gap-2 group">
             <div className="w-7 h-7 rounded-md bg-[#00f5d4]/10 border border-[#00f5d4]/20 flex items-center justify-center group-hover:bg-[#00f5d4]/20 transition-colors">
               <span className="text-[#00f5d4] font-mono text-xs font-bold">IA</span>
             </div>
@@ -138,18 +148,28 @@ export default function Navbar({
             <button
               onClick={openPalette}
               className="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-md bg-white/[0.04] border border-white/[0.08] text-gray-400 text-xs hover:bg-white/[0.07] hover:text-white transition-all"
-              aria-label="Abrir command palette"
+              aria-label={t("palette")}
             >
               <Command size={12} />
               <span>K</span>
             </button>
 
+            <a
+              href={`/${otherLocale}`}
+              hrefLang={otherLocale}
+              lang={otherLocale}
+              aria-label={tCommon("switchLanguageLabel")}
+              className="px-2 py-2 text-xs font-mono text-gray-300 hover:text-white transition-colors"
+            >
+              {tCommon("switchLanguage")}
+            </a>
+
             {/* CTA */}
             <button
-              onClick={() => onOpenAgent?.()}
+              onClick={() => onOpenAgent?.()} aria-label={t("openAgent")}
               className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[#00f5d4] text-black text-sm font-semibold hover:bg-[#00f5d4]/90 transition-all active:scale-95"
             >
-              <Bot size={14} />
+              <MessageSquare size={14} />
               <span className="hidden sm:inline">{t("openAgent")}</span>
             </button>
 
@@ -157,7 +177,8 @@ export default function Navbar({
             <button
               className="md:hidden p-2 text-gray-400 hover:text-white"
               onClick={() => setIsOpen(!isOpen)}
-              aria-label="Menú"
+              aria-label={tCommon("openMenu")}
+              aria-expanded={isOpen}
             >
               {isOpen ? <X size={20} /> : <Menu size={20} />}
             </button>
@@ -189,7 +210,7 @@ export default function Navbar({
                 className="flex items-center gap-2 py-3 text-gray-400 text-sm"
               >
                 <Command size={14} />
-                Command Palette (Ctrl+K)
+                {t("palette")}
               </button>
             </motion.div>
           )}
@@ -205,7 +226,7 @@ export default function Navbar({
               autoFocus
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Buscar sección o skill del agente..."
+              placeholder={t("palette")}
               className="flex-1 bg-transparent text-white placeholder-gray-500 text-sm outline-none"
             />
             <kbd className="text-xs text-gray-600 border border-white/[0.06] rounded px-1.5 py-0.5">
@@ -216,7 +237,7 @@ export default function Navbar({
             {Object.entries(grouped).map(([section, cmds]) => (
               <div key={section}>
                 <div className="px-3 py-1.5 text-[11px] font-medium text-gray-400 uppercase tracking-wider">
-                  {section}
+                  {t(section)}
                 </div>
                 {cmds.map((cmd) => (
                   <button
@@ -225,14 +246,14 @@ export default function Navbar({
                     className="w-full flex items-center gap-3 px-3 py-2.5 text-sm text-gray-300 hover:bg-white/[0.05] hover:text-white transition-colors text-left"
                   >
                     <span className="text-[#00f5d4]">{cmd.icon}</span>
-                    <span className="capitalize">{cmd.label ?? cmd.id}</span>
+                    <span>{t(cmd.id)}</span>
                   </button>
                 ))}
               </div>
             ))}
             {filtered.length === 0 && (
               <div className="px-4 py-8 text-center text-gray-400 text-sm">
-                Sin resultados para &ldquo;{query}&rdquo;
+                {t("paletteEmpty")}
               </div>
             )}
           </div>
