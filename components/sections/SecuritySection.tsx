@@ -61,7 +61,7 @@ export default function SecuritySection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="glass rounded-xl overflow-hidden relative"
+          className="glass overflow-hidden relative"
         >
           {/* Title bar */}
           <div className="flex items-center justify-between px-4 py-3 border-b border-white/[0.06] bg-white/[0.02]">
@@ -71,7 +71,7 @@ export default function SecuritySection() {
                 iatech security
               </span>
             </div>
-            <span className="text-[#00e676] text-xs font-mono font-semibold px-2 py-0.5 rounded bg-[#00e676]/10 border border-[#00e676]/25">
+            <span className="text-[#00e676] text-xs font-mono font-semibold px-2 py-0.5 bg-[#00e676]/10 border border-[#00e676]/25">
               OK
             </span>
           </div>
@@ -94,11 +94,11 @@ export default function SecuritySection() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: 0.2 + i * 0.15 }}
-                  className="flex items-center gap-3 rounded-lg px-3 py-2.5 bg-white/[0.02] border border-white/[0.04] hover:border-[#00e676]/25 transition-colors"
+                  className="flex items-center gap-3 px-3 py-2.5 bg-white/[0.02] border border-white/[0.04] hover:border-[#00e676]/25 transition-colors"
                 >
                   <Check size={16} className="text-[#00e676] shrink-0" />
                   <div
-                    className={`w-7 h-7 rounded-lg ${feat.bg} flex items-center justify-center shrink-0`}
+                    className={`w-7 h-7 ${feat.bg} flex items-center justify-center shrink-0`}
                   >
                     <Icon size={14} className={feat.color} />
                   </div>
@@ -108,7 +108,7 @@ export default function SecuritySection() {
                       {t(`${feat.id}Desc`)}
                     </div>
                   </div>
-                  <span className="text-[10px] font-mono text-[#00e676] border border-[#00e676]/25 rounded px-1.5 py-0.5 shrink-0 tracking-wider">
+                  <span className="text-[10px] font-mono text-[#00e676] border border-[#00e676]/25 px-1.5 py-0.5 shrink-0 tracking-wider">
                     OK
                   </span>
                 </motion.div>

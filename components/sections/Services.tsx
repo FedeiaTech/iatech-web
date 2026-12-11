@@ -87,11 +87,11 @@ export default function Services({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {SERVICES.map((svc, i) => {
             const Icon = svc.icon;
-            const cardClass = `group glass ${svc.border} glass-hover rounded-2xl p-6 h-full transition-all duration-300 cursor-pointer`;
+            const cardClass = `group glass ${svc.border} glass-hover p-6 h-full transition-all duration-300 cursor-pointer`;
 
             const inner = (
               <>
-                <div className={`w-10 h-10 rounded-xl ${svc.iconBg} flex items-center justify-center mb-4 transition-all`}>
+                <div className={`w-10 h-10 ${svc.iconBg} flex items-center justify-center mb-4 transition-all`}>
                   <Icon size={20} className={svc.iconColor} />
                 </div>
                 <h3 className="text-white font-semibold text-lg mb-2">

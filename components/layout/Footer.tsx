@@ -12,7 +12,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <div className="w-7 h-7 rounded-md bg-[#00f5d4]/10 border border-[#00f5d4]/20 flex items-center justify-center">
+              <div className="w-7 h-7 bg-[#00f5d4]/10 border border-[#00f5d4]/20 flex items-center justify-center">
                 <span className="text-[#00f5d4] font-mono text-xs font-bold">IA</span>
               </div>
               <span className="font-semibold text-white">Tech</span>

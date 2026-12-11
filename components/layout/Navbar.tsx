@@ -120,7 +120,7 @@ export default function Navbar({
         <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           {/* Logo */}
           <a href={`/${locale}`} className="flex items-center gap-2 group">
-            <div className="w-7 h-7 rounded-md bg-[#00f5d4]/10 border border-[#00f5d4]/20 flex items-center justify-center group-hover:bg-[#00f5d4]/20 transition-colors">
+            <div className="w-7 h-7 bg-[#00f5d4]/10 border border-[#00f5d4]/20 flex items-center justify-center group-hover:bg-[#00f5d4]/20 transition-colors">
               <span className="text-[#00f5d4] font-mono text-xs font-bold">IA</span>
             </div>
             <span className="font-semibold text-white tracking-tight">
@@ -219,7 +219,7 @@ export default function Navbar({
 
       {/* Command Palette */}
       <Dialog open={paletteOpen} onOpenChange={setPaletteOpen}>
-        <DialogContent className="max-w-lg p-0 bg-[#111] border border-white/[0.1] shadow-2xl overflow-hidden">
+        <DialogContent className="max-w-lg rounded-none p-0 bg-[#111] border border-white/[0.1] shadow-2xl overflow-hidden">
           <div className="flex items-center gap-3 px-4 py-3 border-b border-white/[0.07]">
             <Command size={16} className="text-[#00f5d4]" />
             <input
@@ -229,7 +229,7 @@ export default function Navbar({
               placeholder={t("palette")}
               className="flex-1 bg-transparent text-white placeholder-gray-500 text-sm outline-none"
             />
-            <kbd className="text-xs text-gray-600 border border-white/[0.06] rounded px-1.5 py-0.5">
+            <kbd className="text-xs text-gray-600 border border-white/[0.06] px-1.5 py-0.5">
               ESC
             </kbd>
           </div>

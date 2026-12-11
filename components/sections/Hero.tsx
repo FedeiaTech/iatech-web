@@ -57,15 +57,10 @@ function Terminal() {
   }, []);
 
   return (
-    <div className="glass rounded-xl overflow-hidden">
+    <div className="glass overflow-hidden">
       {/* Terminal title bar */}
       <div className="flex items-center gap-2 px-4 py-3 border-b border-white/[0.06] bg-white/[0.02]">
-        <div className="flex gap-1.5">
-          <div className="w-3 h-3 rounded-full bg-[#ff5f57]" />
-          <div className="w-3 h-3 rounded-full bg-[#febc2e]" />
-          <div className="w-3 h-3 rounded-full bg-[#28c840]" />
-        </div>
-        <span className="text-gray-400 text-xs font-mono ml-2">
+        <span className="text-gray-400 text-xs font-mono">
           iatech-deploy — bash
         </span>
       </div>
@@ -108,7 +103,7 @@ export default function Hero({
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#00f5d4]/20 bg-[#00f5d4]/5 text-[#00f5d4] text-xs font-medium mb-6">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 border border-[#00f5d4]/20 bg-[#00f5d4]/5 text-[#00f5d4] text-xs font-medium mb-6">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#00f5d4] animate-pulse" />
                 {t("badge")}
               </div>

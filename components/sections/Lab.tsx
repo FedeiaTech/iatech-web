@@ -59,25 +59,25 @@ export default function Lab() {
         {/* Closed containment panel with a rotating energy aura */}
         <div className="relative">
           {/* Energy orbs traveling around the frame perimeter */}
-          <div className="pointer-events-none absolute -inset-3 rounded-3xl">
+          <div className="pointer-events-none absolute -inset-3">
             <span className="orbit-orb orbit-orb-a" />
             <span className="orbit-orb orbit-orb-b" />
           </div>
 
           {/* Inner opaque panel — occludes the fixed particle field */}
-          <div className="relative rounded-3xl bg-[#080808] border border-[#00f5d4]/20 px-6 py-12 sm:px-10 sm:py-16 overflow-hidden shadow-[0_0_60px_rgba(0,0,0,0.6)]">
+          <div className="relative bg-[#080808] border border-[#00f5d4]/20 px-6 py-12 sm:px-10 sm:py-16 overflow-hidden shadow-[0_0_60px_rgba(0,0,0,0.6)]">
             {/* HUD corner brackets */}
-            <span className="pointer-events-none absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-[#00f5d4]/50 rounded-tl-lg energy-bracket" />
+            <span className="pointer-events-none absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-[#00f5d4]/50 energy-bracket" />
             <span
-              className="pointer-events-none absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-[#00f5d4]/50 rounded-tr-lg energy-bracket"
+              className="pointer-events-none absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-[#00f5d4]/50 energy-bracket"
               style={{ animationDelay: "0.5s" }}
             />
             <span
-              className="pointer-events-none absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-[#00f5d4]/50 rounded-bl-lg energy-bracket"
+              className="pointer-events-none absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-[#00f5d4]/50 energy-bracket"
               style={{ animationDelay: "1s" }}
             />
             <span
-              className="pointer-events-none absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-[#00f5d4]/50 rounded-br-lg energy-bracket"
+              className="pointer-events-none absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-[#00f5d4]/50 energy-bracket"
               style={{ animationDelay: "1.5s" }}
             />
 
@@ -127,9 +127,9 @@ export default function Lab() {
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.3, delay: i * 0.06 }}
               >
-                <div className="glass glass-hover rounded-2xl p-6 h-full flex flex-col">
+                <div className="glass glass-hover p-6 h-full flex flex-col">
                   <div className="flex items-start justify-between mb-4">
-                    <div className={`w-10 h-10 rounded-xl ${project.bg} flex items-center justify-center`}>
+                    <div className={`w-10 h-10 ${project.bg} flex items-center justify-center`}>
                       <Icon size={20} className={project.color} />
                     </div>
                   </div>
@@ -147,7 +147,7 @@ export default function Lab() {
                         <Badge
                           key={t(tag)}
                           variant="outline"
-                          className="text-xs border-white/[0.1] text-gray-400"
+                          className="rounded-none text-xs border-white/[0.1] text-gray-400"
                         >
                           {t(tag)}
                         </Badge>
