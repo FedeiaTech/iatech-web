@@ -56,13 +56,10 @@ export default function Lab() {
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_55%_at_50%_45%,rgba(0,245,212,0.06),transparent)]" />
 
       <div className="relative max-w-6xl mx-auto">
-        {/* Closed containment panel with a rotating energy aura */}
+        {/* Closed containment panel with a soft glow behind it */}
         <div className="relative">
-          {/* Energy orbs traveling around the frame perimeter */}
-          <div className="pointer-events-none absolute -inset-3">
-            <span className="orbit-orb orbit-orb-a" />
-            <span className="orbit-orb orbit-orb-b" />
-          </div>
+          {/* Still, out-of-focus glow around the frame */}
+          <div className="lab-glow pointer-events-none absolute inset-0" />
 
           {/* Inner opaque panel — occludes the fixed particle field */}
           <div className="relative bg-[#080808] border border-[#00f5d4]/20 px-6 py-12 sm:px-10 sm:py-16 overflow-hidden shadow-[0_0_60px_rgba(0,0,0,0.6)]">

@@ -168,25 +168,10 @@
   top: 0;
   animation: energy-scan 5s ease-in-out infinite;
 }
-@keyframes orbit-travel {
-  from { offset-distance: 0%; }
-  to { offset-distance: 100%; }
-}
-.orbit-orb {
-  position: absolute;
-  width: 160px;
-  height: 160px;
-  border-radius: 9999px;
-  filter: blur(45px);
-  offset-path: inset(0);
-  animation: orbit-travel 5s linear infinite;
-}
-.orbit-orb-a {
-  background: radial-gradient(circle, rgba(0, 245, 212, 0.75), transparent 70%);
-}
-.orbit-orb-b {
-  background: radial-gradient(circle, rgba(0, 230, 118, 0.75), transparent 70%);
-  animation-delay: -2.5s;
+.lab-glow {
+  background: linear-gradient(120deg, #00f5d4, #00e676);
+  filter: blur(40px);
+  opacity: 0.2;
 }
 @keyframes energy-bracket {
   0%, 100% { opacity: 0.35; }
