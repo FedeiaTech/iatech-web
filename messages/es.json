@@ -1,95 +1,112 @@
 {
-  "meta": {
-    "title": "IA Tech | Software, automatización e inteligencia artificial",
-    "description": "Desarrollamos software, automatizaciones y sistemas con inteligencia artificial. Cuéntanos qué quieres resolver."
-  },
-  "common": {
-    "skip": "Saltar al contenido",
-    "switchLanguage": "English"
-  },
   "nav": {
-    "label": "Principal",
-    "method": "Cómo trabajamos",
-    "contact": "Contacto"
+    "services": "Servicios",
+    "lab": "Laboratorio",
+    "security": "Seguridad",
+    "contact": "Contacto",
+    "openAgent": "Iniciar consulta",
+    "palette": "Buscar en la página",
+    "paletteNavigate": "Navegar",
+    "paletteAgent": "Asistente",
+    "paletteEmpty": "Sin resultados",
+    "roi": "Calcular ahorro",
+    "stack": "Elegir tecnología",
+    "lead": "Consulta inicial"
   },
   "hero": {
-    "title": "Hacemos que las piezas encajen.",
-    "lead": "Desarrollamos software, automatizaciones y sistemas con inteligencia artificial para empresas, profesionales y personas con una idea por construir.",
-    "question": "¿Qué quieres resolver?",
-    "cta": "Hablar de esto",
-    "intents": {
-      "automate": {
-        "label": "Que una tarea se haga sola",
-        "p1": "Llega la información",
-        "p2": "Se ordena",
-        "p3": "Se procesa",
-        "p4": "La tarea queda hecha",
-        "desc": "Automatizamos los pasos que se repiten. Tú decides cuáles necesitan la aprobación de una persona."
-      },
-      "ai": {
-        "label": "Que la IA trabaje con mis datos",
-        "p1": "Tus documentos",
-        "p2": "Un modelo de IA",
-        "p3": "La revisión de una persona",
-        "p4": "Una respuesta útil",
-        "desc": "Usamos IA para leer, buscar, clasificar o responder. Si la información es privada, puede funcionar en tus propios equipos."
-      },
-      "connect": {
-        "label": "Que mis sistemas se entiendan",
-        "p1": "Lo que ya usas",
-        "p2": "Una conexión a medida",
-        "p3": "Datos en común",
-        "p4": "Todo en un lugar",
-        "desc": "Unimos programas que hoy funcionan por separado, sin obligarte a reemplazar los que te sirven."
-      },
-      "build": {
-        "label": "Convertir una idea en producto",
-        "p1": "La idea",
-        "p2": "Un prototipo",
-        "p3": "Pruebas con personas",
-        "p4": "El producto",
-        "desc": "Diseñamos y programamos sitios, apps, programas de escritorio y videojuegos, hasta publicarlos."
-      },
-      "start": {
-        "label": "Saber por dónde empezar",
-        "p1": "Cómo trabajas hoy",
-        "p2": "Lo que te frena",
-        "p3": "Las opciones",
-        "p4": "Un primer paso",
-        "desc": "Revisamos tu caso y te decimos qué conviene hacer primero. A veces no hace falta programar nada."
-      }
+    "badge": "Sistemas Autónomos",
+    "title": "Automatización con Propósito",
+    "subtitle": "Transformamos infraestructura manual en sistemas autónomos. IA Local, workflows inteligentes y software que escala con tu negocio.",
+    "cta": "Iniciar consulta",
+    "ctaSecondary": "Ver proyectos",
+    "trust1": "IA local o en la nube",
+    "trust2": "Software a medida",
+    "trust3": "Español e inglés"
+  },
+  "services": {
+    "title": "Servicios",
+    "subtitle": "Soluciones técnicas para operaciones que escalan.",
+    "aiLocal": {
+      "title": "AI Local Deployment",
+      "desc": "Modelos de lenguaje que funcionan en tu propia infraestructura, para trabajar con información que no puede salir de ella."
+    },
+    "automation": {
+      "title": "Workflow Automation",
+      "desc": "Integración de n8n y APIs para conectar sistemas dispares. Lo que parece imposible, sistematizado."
+    },
+    "software": {
+      "title": "Software a medida",
+      "desc": "Sitios web, apps y programas de escritorio hechos para tu forma de trabajar."
+    },
+    "consulting": {
+      "title": "Consultoría Técnica",
+      "desc": "Evaluación de stack, arquitectura de agentes y hoja de ruta de implementación de IA."
+    },
+    "security": {
+      "title": "Seguridad & Soberanía",
+      "desc": "Permisos, copias de seguridad y control sobre qué datos salen de tu organización."
+    },
+    "cta": "Consultar",
+    "products": {
+      "title": "Productos digitales",
+      "desc": "Llevamos una idea desde el prototipo hasta la publicación: apps, herramientas y videojuegos."
     }
   },
-  "method": {
-    "title": "Cómo trabajamos",
-    "listenTitle": "Escuchamos",
-    "listenDesc": "Queremos entender el problema antes de elegir una herramienta. Te preguntamos cómo lo resuelves hoy y qué te molesta.",
-    "tryTitle": "Probamos en pequeño",
-    "tryDesc": "Armamos una primera versión para que la uses. Con lo que nos digas, seguimos, cambiamos o paramos.",
-    "runTitle": "Lo dejamos andando",
-    "runDesc": "Te enseñamos a usarlo y acordamos contigo quién lo mantiene."
+  "lab": {
+    "title": "Laboratorio",
+    "subtitle": "Una muestra de lo que hacemos.",
+    "all": "Todos",
+    "ai": "IA",
+    "automation": "Automatización",
+    "tools": "Herramientas",
+    "view": "Ver proyecto",
+    "ferrematica": "Punto de venta, tienda online y envíos conectados para una ferretería.",
+    "conidia": "Espacio de trabajo para usar varios agentes de IA a la vez.",
+    "spritelab": "Editor de frames y grilla que convierte videos en sprite sheets."
   },
-  "work": {
-    "title": "Ya hicimos",
-    "text": "un <ferrematica>sistema para una ferretería</ferrematica>, un <conidia>espacio de trabajo para agentes de IA</conidia>, unos <organyzer>tableros para equipos</organyzer> y un <neural>juego de lógica</neural>."
-  },
-  "contact": {
-    "title": "Cuéntanos qué tienes en mente.",
-    "desc": "Con dos o tres líneas alcanza para empezar.",
-    "button": "Escribir un email",
-    "mailSubject": "Consulta desde la web",
-    "assistant": "Preguntar al asistente"
+  "security": {
+    "title": "Seguridad",
+    "subtitle": "Practicamos lo que predicamos.",
+    "intro": "Las mismas medidas que usamos en este sitio y en los sistemas que desarrollamos.",
+    "headersTitle": "Cabeceras de seguridad",
+    "headersDesc": "CSP, HSTS y bloqueo de marcos en cada página de este sitio.",
+    "dataTitle": "Permisos por rol",
+    "dataDesc": "Cada persona accede según su función.",
+    "localTitle": "IA local cuando hace falta",
+    "localDesc": "Si los datos son sensibles, el modelo puede funcionar en tus equipos.",
+    "rateTitle": "Límite de uso",
+    "rateDesc": "Frenamos el abuso automático de los servicios públicos."
   },
   "agent": {
     "title": "Iatech Sentinel",
-    "subtitle": "Asistente de IA Tech",
-    "privacy": "Usa un servicio de IA externo. No compartas datos sensibles.",
+    "subtitle": "Consultor técnico de IA Tech",
     "placeholder": "¿En qué puedo ayudarte?",
-    "typing": "Sentinel está escribiendo...",
+    "typing": "Sentinel está analizando...",
     "maintenance": "Sentinel no está disponible. Escríbenos a iatechsoftware@gmail.com.",
-    "rateLimit": "Demasiadas consultas. Intenta en {seconds} segundos."
+    "rateLimit": "Demasiadas consultas. Intenta en {seconds} segundos.",
+    "privacy": "Usa un servicio de IA externo. No compartas datos sensibles."
   },
   "footer": {
-    "place": "Santa Fe, Argentina"
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Privacidad",
+    "security": "Seguridad",
+    "tagline": "Automatización con propósito, inteligencia artificial y software a medida."
+  },
+  "meta": {
+    "title": "IA Tech | Automatización con Propósito",
+    "description": "Automatización, inteligencia artificial y desarrollo de software."
+  },
+  "common": {
+    "skip": "Saltar al contenido",
+    "openMenu": "Abrir menú",
+    "switchLanguage": "EN",
+    "switchLanguageLabel": "View in English"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "Cuéntanos qué tienes en mente",
+    "desc": "Con dos o tres líneas alcanza para empezar.",
+    "button": "Escribir un email",
+    "mailSubject": "Consulta desde la web"
   }
 }

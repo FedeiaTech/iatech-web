@@ -1,95 +1,112 @@
 {
-  "meta": {
-    "title": "IA Tech | Software, automation and artificial intelligence",
-    "description": "We build software, automations and systems that use artificial intelligence. Tell us what you want to solve."
-  },
-  "common": {
-    "skip": "Skip to content",
-    "switchLanguage": "Español"
-  },
   "nav": {
-    "label": "Main",
-    "method": "How we work",
-    "contact": "Contact"
+    "services": "Services",
+    "lab": "Lab",
+    "security": "Security",
+    "contact": "Contact",
+    "openAgent": "Start consultation",
+    "palette": "Search this page",
+    "paletteNavigate": "Go to",
+    "paletteAgent": "Assistant",
+    "paletteEmpty": "No results",
+    "roi": "Estimate savings",
+    "stack": "Choose technology",
+    "lead": "First consultation"
   },
   "hero": {
-    "title": "We make the pieces fit.",
-    "lead": "We build software, automations and systems that use artificial intelligence, for companies, professionals and people with an idea to make.",
-    "question": "What do you want to solve?",
-    "cta": "Talk about this",
-    "intents": {
-      "automate": {
-        "label": "Have a task do itself",
-        "p1": "Information comes in",
-        "p2": "It gets sorted",
-        "p3": "It gets processed",
-        "p4": "The task is done",
-        "desc": "We automate the steps that repeat. You decide which ones need a person to approve them."
-      },
-      "ai": {
-        "label": "Put AI to work on my data",
-        "p1": "Your documents",
-        "p2": "An AI model",
-        "p3": "A person's review",
-        "p4": "A useful answer",
-        "desc": "We use AI to read, search, sort or reply. If the information is private, it can run on your own machines."
-      },
-      "connect": {
-        "label": "Get my systems talking",
-        "p1": "What you already use",
-        "p2": "A custom connection",
-        "p3": "Shared data",
-        "p4": "All in one place",
-        "desc": "We join programs that work separately today, and you keep the ones that serve you."
-      },
-      "build": {
-        "label": "Turn an idea into a product",
-        "p1": "The idea",
-        "p2": "A prototype",
-        "p3": "Tests with people",
-        "p4": "The product",
-        "desc": "We design and program websites, apps, desktop software and games, all the way to release."
-      },
-      "start": {
-        "label": "Find out where to start",
-        "p1": "How you work today",
-        "p2": "What slows you down",
-        "p3": "The options",
-        "p4": "A first step",
-        "desc": "We review your case and tell you what to do first. Sometimes nothing needs to be programmed."
-      }
+    "badge": "Autonomous Systems",
+    "title": "Automation with Purpose",
+    "subtitle": "We transform manual infrastructure into autonomous systems. Local AI, intelligent workflows and software that scales with your business.",
+    "cta": "Start consultation",
+    "ctaSecondary": "View projects",
+    "trust1": "Local or cloud AI",
+    "trust2": "Custom software",
+    "trust3": "English and Spanish"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Technical solutions for operations that scale.",
+    "aiLocal": {
+      "title": "AI Local Deployment",
+      "desc": "Language models that run on your own infrastructure, for information that cannot leave it."
+    },
+    "automation": {
+      "title": "Workflow Automation",
+      "desc": "n8n and API integration to connect disparate systems. What seems impossible, systematized."
+    },
+    "software": {
+      "title": "Custom software",
+      "desc": "Websites, apps and desktop programs made for the way you work."
+    },
+    "consulting": {
+      "title": "Technical Consulting",
+      "desc": "Stack evaluation, agent architecture and AI implementation roadmap."
+    },
+    "security": {
+      "title": "Security & Sovereignty",
+      "desc": "Permissions, backups and control over which data leaves your organization."
+    },
+    "cta": "Ask about this",
+    "products": {
+      "title": "Digital products",
+      "desc": "We take an idea from prototype to release: apps, tools and games."
     }
   },
-  "method": {
-    "title": "How we work",
-    "listenTitle": "We listen",
-    "listenDesc": "We want to understand the problem before choosing a tool. We ask how you handle it today and what bothers you.",
-    "tryTitle": "We try it small",
-    "tryDesc": "We make a first version for you to use. From what you tell us, we go on, change it or stop.",
-    "runTitle": "We leave it running",
-    "runDesc": "We teach you how to use it and agree with you on who maintains it."
+  "lab": {
+    "title": "Lab",
+    "subtitle": "A sample of what we do.",
+    "all": "All",
+    "ai": "AI",
+    "automation": "Automation",
+    "tools": "Tools",
+    "view": "View project",
+    "ferrematica": "Connected point of sale, online store and deliveries for a hardware store.",
+    "conidia": "Workspace for using several AI agents at once.",
+    "spritelab": "Frame and grid editor that turns video into sprite sheets."
   },
-  "work": {
-    "title": "So far we have made",
-    "text": "a <ferrematica>system for a hardware store</ferrematica>, a <conidia>workspace for AI agents</conidia>, some <organyzer>boards for teams</organyzer> and a <neural>logic game</neural>."
-  },
-  "contact": {
-    "title": "Tell us what you have in mind.",
-    "desc": "Two or three lines are enough to start.",
-    "button": "Send an email",
-    "mailSubject": "Inquiry from the website",
-    "assistant": "Ask the assistant"
+  "security": {
+    "title": "Security",
+    "subtitle": "We practice what we preach.",
+    "intro": "The same measures we use on this site and in the systems we build.",
+    "headersTitle": "Security headers",
+    "headersDesc": "CSP, HSTS and frame blocking on every page of this site.",
+    "dataTitle": "Permissions by role",
+    "dataDesc": "Each person gets access according to their job.",
+    "localTitle": "Local AI when needed",
+    "localDesc": "If the data is sensitive, the model can run on your machines.",
+    "rateTitle": "Usage limits",
+    "rateDesc": "We slow down automated abuse of public services."
   },
   "agent": {
     "title": "Iatech Sentinel",
-    "subtitle": "IA Tech assistant",
-    "privacy": "Uses an external AI service. Do not share sensitive data.",
+    "subtitle": "IA Tech technical consultant",
     "placeholder": "How can I help you?",
-    "typing": "Sentinel is typing...",
+    "typing": "Sentinel is analyzing...",
     "maintenance": "Sentinel is unavailable. Write to iatechsoftware@gmail.com.",
-    "rateLimit": "Too many requests. Try again in {seconds} seconds."
+    "rateLimit": "Too many requests. Try again in {seconds} seconds.",
+    "privacy": "Uses an external AI service. Do not share sensitive data."
   },
   "footer": {
-    "place": "Santa Fe, Argentina"
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
+    "security": "Security",
+    "tagline": "Automation with purpose, artificial intelligence and custom software."
+  },
+  "meta": {
+    "title": "IA Tech | Automation with Purpose",
+    "description": "Automation, artificial intelligence and software development."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "openMenu": "Open menu",
+    "switchLanguage": "ES",
+    "switchLanguageLabel": "Ver en español"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Tell us what you have in mind",
+    "desc": "Two or three lines are enough to start.",
+    "button": "Send an email",
+    "mailSubject": "Inquiry from the website"
   }
 }
