@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useMemo } from "react";
+import { useReducedMotion } from "framer-motion";
 import { Canvas, useFrame } from "@react-three/fiber";
 import * as THREE from "three";
 
@@ -56,10 +57,13 @@ function Particles({ count = 450 }: { count?: number }) {
 }
 
 export default function ParticleField() {
+  const reduced = useReducedMotion();
+
   return (
     <Canvas
       camera={{ position: [0, 0, 5], fov: 75 }}
       style={{ background: "transparent" }}
+      frameloop={reduced ? "demand" : "always"}
       dpr={[1, 1.5]}
     >
       <Particles />

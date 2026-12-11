@@ -70,7 +70,7 @@ export default function LeadQualifier({ data }: { data: LeadData }) {
         className="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl bg-[#00f5d4] text-black font-semibold text-sm hover:bg-[#00f5d4]/90 transition-all active:scale-95"
       >
         <Mail size={15} />
-        Escribir a IA Tech
+        Escribir a IATech
       </a>
     </div>
   );

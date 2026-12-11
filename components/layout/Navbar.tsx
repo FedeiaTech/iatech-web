@@ -2,10 +2,11 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { useLocale, useTranslations } from "next-intl";
+import Logo from "@/components/layout/Logo";
 import { SENTINEL_ENABLED } from "@/lib/contact";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  Command,
+  Search,
   Bot,
   FolderKanban,
   MessageSquare,
@@ -20,6 +21,7 @@ import {
 import {
   Dialog,
   DialogContent,
+  DialogTitle,
 } from "@/components/ui/dialog";
 
 interface NavItem {
@@ -28,11 +30,43 @@ interface NavItem {
   icon: React.ReactNode;
 }
 
-const ALL_COMMANDS = [
+interface SearchEntry {
+  id: string;
+  icon: React.ReactNode;
+  section: string;
+  // Page section to scroll to when it differs from the id.
+  target?: string;
+  // Translation key or fixed name; defaults to nav.<id>.
+  labelKey?: string;
+  name?: string;
+}
+
+const SERVICE_IDS = ["automation", "software", "consulting", "security", "products"];
+const PROJECT_NAMES = ["Ferremática", "Conidia", "Sprite Lab"];
+
+// Lets "ferrematica" find "Ferremática".
+const normalize = (text: string) =>
+  text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
+const ALL_COMMANDS: SearchEntry[] = [
   { id: "services", icon: <Layers size={16} />, section: "paletteNavigate" },
   { id: "lab", icon: <FolderKanban size={16} />, section: "paletteNavigate" },
   { id: "security", icon: <Shield size={16} />, section: "paletteNavigate" },
   { id: "contact", icon: <Mail size={16} />, section: "paletteNavigate" },
+  ...SERVICE_IDS.map((id) => ({
+    id: `service-${id}`,
+    icon: <Layers size={16} />,
+    section: "paletteServices",
+    target: "services",
+    labelKey: `services.${id}.title`,
+  })),
+  ...PROJECT_NAMES.map((name) => ({
+    id: `project-${name}`,
+    icon: <FolderKanban size={16} />,
+    section: "paletteProjects",
+    target: "lab",
+    name,
+  })),
   { id: "roi", icon: <Calculator size={16} />, section: "paletteAgent" },
   { id: "stack", icon: <Zap size={16} />, section: "paletteAgent" },
   { id: "lead", icon: <Bot size={16} />, section: "paletteAgent" },
@@ -49,6 +83,7 @@ export default function Navbar({
 }) {
   const t = useTranslations("nav");
   const tCommon = useTranslations("common");
+  const tAll = useTranslations();
   const locale = useLocale();
   const otherLocale = locale === "es" ? "en" : "es";
   const [isOpen, setIsOpen] = useState(false);
@@ -85,8 +120,11 @@ export default function Navbar({
     { label: t("contact"), href: "#contact", icon: <Mail size={14} /> },
   ];
 
+  const labelOf = (cmd: SearchEntry) =>
+    cmd.name ?? tAll(cmd.labelKey ?? `nav.${cmd.id}`);
+
   const filtered = PALETTE_COMMANDS.filter((cmd) =>
-    t(cmd.id).toLowerCase().includes(query.toLowerCase())
+    normalize(labelOf(cmd)).includes(normalize(query.trim()))
   );
 
   const grouped = filtered.reduce<Record<string, typeof ALL_COMMANDS>>(
@@ -103,8 +141,10 @@ export default function Navbar({
     if (cmd.section === "paletteAgent") {
       onOpenAgent?.(cmd.id);
     } else {
-      const el = document.getElementById(cmd.id);
-      el?.scrollIntoView({ behavior: "smooth" });
+      // Wait for the dialog to release the page scroll before moving.
+      setTimeout(() => {
+        document.getElementById(cmd.target ?? cmd.id)?.scrollIntoView();
+      }, 150);
     }
   }
 
@@ -120,16 +160,11 @@ export default function Navbar({
         <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           {/* Logo */}
           <a href={`/${locale}`} className="flex items-center gap-2 group">
-            <div className="w-7 h-7 bg-[#00f5d4]/10 border border-[#00f5d4]/20 flex items-center justify-center group-hover:bg-[#00f5d4]/20 transition-colors">
-              <span className="text-[#00f5d4] font-mono text-xs font-bold">IA</span>
-            </div>
-            <span className="font-semibold text-white tracking-tight">
-              Tech
-            </span>
+            <Logo />
           </a>
 
           {/* Desktop nav */}
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden md:flex items-center gap-4 lg:gap-6">
             {navItems.map((item) => (
               <a
                 key={item.href}
@@ -147,11 +182,11 @@ export default function Navbar({
             {/* Command palette trigger */}
             <button
               onClick={openPalette}
-              className="btn btn-sm btn-line hidden md:flex items-center gap-2 px-4 py-2 text-gray-300 text-xs hover:text-white cursor-pointer"
-              aria-label={t("palette")}
+              className="btn btn-sm btn-line hidden lg:flex items-center gap-2 px-4 py-2 text-gray-300 text-xs hover:text-white cursor-pointer"
+              aria-haspopup="dialog"
             >
-              <Command size={12} />
-              <span>K</span>
+              <Search size={14} aria-hidden="true" />
+              <span>{t("search")}</span>
             </button>
 
             <a
@@ -206,10 +241,13 @@ export default function Navbar({
                 </a>
               ))}
               <button
-                onClick={openPalette}
+                onClick={() => {
+                  setIsOpen(false);
+                  openPalette();
+                }}
                 className="flex items-center gap-2 py-3 text-gray-400 text-sm"
               >
-                <Command size={14} />
+                <Search size={14} aria-hidden="true" />
                 {t("palette")}
               </button>
             </motion.div>
@@ -219,19 +257,34 @@ export default function Navbar({
 
       {/* Command Palette */}
       <Dialog open={paletteOpen} onOpenChange={setPaletteOpen}>
-        <DialogContent className="max-w-lg rounded-none p-0 bg-[#111] border border-white/[0.1] shadow-2xl overflow-hidden">
+        <DialogContent
+          showCloseButton={false}
+          className="sm:max-w-lg rounded-none gap-0 p-0 bg-[#111] border border-white/[0.1] shadow-2xl overflow-hidden"
+        >
+          <DialogTitle className="sr-only">{t("palette")}</DialogTitle>
           <div className="flex items-center gap-3 px-4 py-3 border-b border-white/[0.07]">
-            <Command size={16} className="text-[#00f5d4]" />
+            <Search size={16} aria-hidden="true" className="text-[#00f5d4]" />
             <input
               autoFocus
+              type="search"
+              autoComplete="off"
+              aria-label={t("palette")}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" && filtered[0]) handlePaletteSelect(filtered[0]);
+              }}
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder={t("palette")}
-              className="flex-1 bg-transparent text-white placeholder-gray-500 text-sm outline-none"
+              placeholder={t("paletteHint")}
+              className="flex-1 bg-transparent text-white placeholder-gray-400 text-base outline-none [&::-webkit-search-cancel-button]:hidden"
             />
-            <kbd className="text-xs text-gray-600 border border-white/[0.06] px-1.5 py-0.5">
-              ESC
-            </kbd>
+            <button
+              type="button"
+              onClick={() => setPaletteOpen(false)}
+              aria-label={t("closeSearch")}
+              className="p-1 text-gray-400 hover:text-white cursor-pointer"
+            >
+              <X size={16} aria-hidden="true" />
+            </button>
           </div>
           <div className="max-h-80 overflow-y-auto py-2">
             {Object.entries(grouped).map(([section, cmds]) => (
@@ -246,7 +299,7 @@ export default function Navbar({
                     className="w-full flex items-center gap-3 px-3 py-2.5 text-sm text-gray-300 hover:bg-white/[0.05] hover:text-white transition-colors text-left"
                   >
                     <span className="text-[#00f5d4]">{cmd.icon}</span>
-                    <span>{t(cmd.id)}</span>
+                    <span>{labelOf(cmd)}</span>
                   </button>
                 ))}
               </div>

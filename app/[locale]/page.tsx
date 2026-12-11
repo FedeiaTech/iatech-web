@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { MotionConfig } from "framer-motion";
 import dynamic from "next/dynamic";
 import { SENTINEL_ENABLED } from "@/lib/contact";
 import Navbar from "@/components/layout/Navbar";
@@ -22,11 +23,18 @@ const ParticleField = dynamic(
 
 export default function HomePage() {
   const [agentOpen, setAgentOpen] = useState(false);
+  const [showParticles, setShowParticles] = useState(false);
   const [activeSkill, setActiveSkill] = useState<string | undefined>();
+
+  // Decorative background: load it once the content is already on screen.
+  useEffect(() => {
+    const timer = setTimeout(() => setShowParticles(true), 1200);
+    return () => clearTimeout(timer);
+  }, []);
 
   function openAgent(skill?: string) {
     if (!SENTINEL_ENABLED) {
-      document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+      document.getElementById("contact")?.scrollIntoView();
       return;
     }
     setActiveSkill(skill);
@@ -34,10 +42,10 @@ export default function HomePage() {
   }
 
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       {/* Fixed global background — flying particle clusters stay put while scrolling */}
       <div className="fixed inset-0 -z-10 pointer-events-none">
-        <ParticleField />
+        {showParticles && <ParticleField />}
       </div>
       <div className="fixed inset-0 -z-10 pointer-events-none bg-[radial-gradient(ellipse_80%_50%_at_50%_0%,rgba(0,245,212,0.04),transparent)]" />
 
@@ -57,6 +65,6 @@ export default function HomePage() {
           initialSkill={activeSkill}
         />
       )}
-    </>
+    </MotionConfig>
   );
 }

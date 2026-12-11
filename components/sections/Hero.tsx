@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useState, useRef } from "react";
-import { motion } from "framer-motion";
+import { useEffect, useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Bot, ArrowRight, ChevronRight } from "lucide-react";
 
@@ -46,14 +46,15 @@ function TerminalLine({
 
 function Terminal() {
   const t = useTranslations("hero.terminal");
+  const reduced = useReducedMotion();
   const [visibleLines, setVisibleLines] = useState<number[]>([]);
 
   useEffect(() => {
     const timers = TERMINAL_LINES.map((line, i) =>
-      setTimeout(() => setVisibleLines((prev) => [...prev, i]), line.delay)
+      setTimeout(() => setVisibleLines((prev) => [...prev, i]), reduced ? 0 : line.delay)
     );
     return () => timers.forEach(clearTimeout);
-  }, []);
+  }, [reduced]);
 
   return (
     <div className="glass overflow-hidden">
@@ -98,18 +99,14 @@ export default function Hero({
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Left: Copy */}
           <div>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-            >
+            <div>
               <div className="inline-flex items-center gap-2 px-3 py-1.5 border border-[#00f5d4]/20 bg-[#00f5d4]/5 text-[#00f5d4] text-xs font-medium mb-6">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#00f5d4] animate-pulse" />
                 {t("badge")}
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.1] mb-6">
-                <span className="gradient-text-cyan">IA Tech:</span>
+                <span className="gradient-text-cyan">IATech:</span>
                 <br />
                 {t("title")}
               </h1>
@@ -150,17 +147,13 @@ export default function Hero({
                   {t("trust3")}
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
 
           {/* Right: Terminal */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-          >
+          <div>
             <Terminal />
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>

@@ -11,7 +11,12 @@
     "paletteEmpty": "No results",
     "roi": "Estimate savings",
     "stack": "Choose technology",
-    "lead": "First consultation"
+    "lead": "First consultation",
+    "search": "Search",
+    "paletteHint": "Find a service or project",
+    "paletteServices": "Services",
+    "paletteProjects": "Projects",
+    "closeSearch": "Close search"
   },
   "hero": {
     "badge": "Software and artificial intelligence",
@@ -23,7 +28,7 @@
     "trust2": "A proposal for your case",
     "trust3": "English and Spanish",
     "terminal": {
-      "window": "ia tech",
+      "window": "iatech",
       "cmd": "$ iatech --help",
       "line1": "→ Automate repetitive tasks",
       "line2": "→ Connect separate systems",
@@ -89,8 +94,8 @@
     "trackingWhere": "THIS SITE"
   },
   "agent": {
-    "title": "Iatech Sentinel",
-    "subtitle": "IA Tech technical consultant",
+    "title": "IATech Sentinel",
+    "subtitle": "IATech technical consultant",
     "placeholder": "How can I help you?",
     "typing": "Sentinel is analyzing...",
     "maintenance": "Sentinel is unavailable. Write to iatechsoftware@gmail.com.",
@@ -104,8 +109,8 @@
     "tagline": "Automation with purpose, artificial intelligence and custom software."
   },
   "meta": {
-    "title": "IA Tech | Automation with Purpose",
-    "description": "Automation, artificial intelligence and software development."
+    "title": "IATech | Custom software, automation and AI",
+    "description": "IATech builds custom software, automations and AI tools for people and companies. Each proposal is shaped around the case."
   },
   "common": {
     "skip": "Skip to content",

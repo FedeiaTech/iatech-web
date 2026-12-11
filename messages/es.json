@@ -11,7 +11,12 @@
     "paletteEmpty": "Sin resultados",
     "roi": "Calcular ahorro",
     "stack": "Elegir tecnología",
-    "lead": "Consulta inicial"
+    "lead": "Consulta inicial",
+    "search": "Buscar",
+    "paletteHint": "Busca un servicio o proyecto",
+    "paletteServices": "Servicios",
+    "paletteProjects": "Proyectos",
+    "closeSearch": "Cerrar búsqueda"
   },
   "hero": {
     "badge": "Software e inteligencia artificial",
@@ -23,7 +28,7 @@
     "trust2": "Propuesta según tu caso",
     "trust3": "Español e inglés",
     "terminal": {
-      "window": "ia tech",
+      "window": "iatech",
       "cmd": "$ iatech --ayuda",
       "line1": "→ Automatizar tareas repetitivas",
       "line2": "→ Conectar sistemas entre sí",
@@ -89,8 +94,8 @@
     "trackingWhere": "ESTE SITIO"
   },
   "agent": {
-    "title": "Iatech Sentinel",
-    "subtitle": "Consultor técnico de IA Tech",
+    "title": "IATech Sentinel",
+    "subtitle": "Consultor técnico de IATech",
     "placeholder": "¿En qué puedo ayudarte?",
     "typing": "Sentinel está analizando...",
     "maintenance": "Sentinel no está disponible. Escríbenos a iatechsoftware@gmail.com.",
@@ -104,8 +109,8 @@
     "tagline": "Automatización con propósito, inteligencia artificial y software a medida."
   },
   "meta": {
-    "title": "IA Tech | Automatización con Propósito",
-    "description": "Automatización, inteligencia artificial y desarrollo de software."
+    "title": "IATech | Software a medida, automatización e IA",
+    "description": "IATech crea software a medida, automatizaciones y herramientas con inteligencia artificial para personas y empresas. Cada propuesta se define según el caso."
   },
   "common": {
     "skip": "Saltar al contenido",

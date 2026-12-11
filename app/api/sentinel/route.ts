@@ -24,7 +24,7 @@ export async function POST(request: NextRequest) {
       JSON.stringify({
         role: "assistant",
         content:
-          "**Modo demo activo.** Configura `ANTHROPIC_API_KEY` para activar Iatech Sentinel en producción.",
+          "**Modo demo activo.** Configura `ANTHROPIC_API_KEY` para activar IATech Sentinel en producción.",
       }),
       { headers: { "Content-Type": "application/json" } }
     );

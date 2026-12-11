@@ -17,7 +17,7 @@ interface SentinelChatProps {
 const SKILL_PROMPTS: Record<string, string> = {
   roi: "Quiero calcular el ROI de automatizar mis procesos manuales.",
   stack: "Necesito recomendación de stack tecnológico según mis prioridades.",
-  lead: "Me interesa una consulta técnica con IA Tech.",
+  lead: "Me interesa una consulta técnica con IATech.",
   products: "Quiero convertir una idea en un producto.",
   automation: "Quiero automatizar tareas de mi negocio.",
   software: "Necesito desarrollo de software a medida.",
@@ -153,7 +153,7 @@ export default function SentinelChat({
             transition={{ type: "spring", damping: 30, stiffness: 300 }}
             className="fixed right-0 top-0 bottom-0 w-full max-w-md bg-[#0d0d0d] border-l border-white/[0.08] z-50 flex flex-col"
             role="dialog"
-            aria-label="Iatech Sentinel"
+            aria-label="IATech Sentinel"
             aria-modal="true"
           >
             {/* Header */}

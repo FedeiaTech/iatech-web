@@ -1,3 +1,4 @@
+export const SITE_URL = "https://iatechweb.vercel.app";
 export const CONTACT_EMAIL = "iatechsoftware@gmail.com";
 
 // Sentinel needs ANTHROPIC_API_KEY on the server. Until it is configured,

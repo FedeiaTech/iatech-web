@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import Logo from "@/components/layout/Logo";
 import { Mail, Shield } from "lucide-react";
 import { CONTACT_EMAIL, mailto } from "@/lib/contact";
 
@@ -12,10 +13,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <div className="w-7 h-7 bg-[#00f5d4]/10 border border-[#00f5d4]/20 flex items-center justify-center">
-                <span className="text-[#00f5d4] font-mono text-xs font-bold">IA</span>
-              </div>
-              <span className="font-semibold text-white">Tech</span>
+              <Logo />
             </div>
             <p className="text-sm text-gray-400 max-w-xs">
               {t("tagline")}
@@ -25,7 +23,7 @@ export default function Footer() {
           {/* Contact */}
           <div className="md:col-span-2 flex items-center md:justify-end">
             <a
-              href={mailto("IA Tech")}
+              href={mailto("IATech")}
               className="btn btn-sm btn-line flex items-center gap-2 px-5 py-2.5 text-[#00f5d4] text-sm"
             >
               <Mail size={14} aria-hidden="true" />
@@ -36,7 +34,7 @@ export default function Footer() {
 
         <div className="mt-8 pt-6 border-t border-white/[0.04] flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-gray-400">
-            © {new Date().getFullYear()} IA Tech. {t("rights")}
+            © {new Date().getFullYear()} IATech. {t("rights")}
           </p>
           <div className="flex items-center gap-4">
             <a

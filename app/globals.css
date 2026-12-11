@@ -274,6 +274,15 @@
   outline-offset: -6px;
 }
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .energy-scan,
+  .energy-bracket,
+  .cursor-blink,
+  .animate-pulse {
+    animation: none;
+  }
   .btn {
     transition: none;
   }
