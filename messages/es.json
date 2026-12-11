@@ -1,100 +1,84 @@
 {
   "meta": {
-    "title": "IA Tech | Software y automatización para comercios y pymes",
-    "description": "Puntos de venta, tiendas online, apps y automatización para comercios y pymes. Conoce los sistemas que ya construimos."
+    "title": "IA Tech | Software, automatización e inteligencia artificial",
+    "description": "Desarrollamos software, automatizaciones y sistemas con inteligencia artificial. Cuéntanos qué quieres resolver."
   },
   "common": {
     "skip": "Saltar al contenido",
-    "openMenu": "Abrir menú",
-    "switchLanguage": "EN",
-    "switchLanguageLabel": "View in English"
+    "switchLanguage": "English"
   },
   "nav": {
-    "services": "Servicios",
-    "projects": "Proyectos",
-    "security": "Seguridad",
-    "contact": "Contacto",
-    "openAgent": "Consultar",
-    "palette": "Buscar en la página",
-    "paletteNavigate": "Navegar",
-    "paletteAgent": "Asistente",
-    "paletteEmpty": "Sin resultados",
-    "roi": "Calcular ahorro",
-    "stack": "Elegir tecnología",
-    "lead": "Consulta inicial"
+    "label": "Principal",
+    "method": "Cómo trabajamos",
+    "contact": "Contacto"
   },
   "hero": {
-    "badge": "Software para comercios y pymes",
-    "title": "Tu negocio en un solo sistema",
-    "subtitle": "Conectamos el mostrador, la tienda online y los envíos para que no tengas que cargar lo mismo dos veces. Lo hicimos primero para nuestra propia ferretería.",
-    "cta": "Contar mi caso",
-    "ctaSecondary": "Ver proyectos",
-    "flowTitle": "Ejemplo: una venta en Ferremática",
-    "flow1": "Se cobra en el mostrador",
-    "flow2": "Baja el stock en el punto de venta",
-    "flow3": "La tienda online recibe el stock nuevo",
-    "flow4": "El cadete ve el envío en su celular",
-    "flowEnd": "Los precios y el stock se cargan una vez"
-  },
-  "services": {
-    "title": "Servicios",
-    "subtitle": "Qué podemos hacer por tu negocio",
-    "cta": "Consultar",
-    "retail": {
-      "title": "Sistemas para comercios",
-      "desc": "Punto de venta, stock, tienda online y envíos. Puedes empezar por uno y sumar el resto cuando lo necesites."
-    },
-    "software": {
-      "title": "Software a medida",
-      "desc": "Programas de escritorio, sitios web y apps para celular cuando lo que se vende hecho no encaja con tu forma de trabajar."
-    },
-    "automation": {
-      "title": "Automatización e IA",
-      "desc": "Conectamos las herramientas que ya usas para quitarte tareas repetidas. Si tus datos no pueden salir de la empresa, la IA puede funcionar en tus equipos."
-    },
-    "consulting": {
-      "title": "Consultoría técnica",
-      "desc": "Revisamos cómo trabajas hoy y te decimos qué conviene automatizar primero, con qué herramientas y qué es mejor dejar como está."
+    "title": "Hacemos que las piezas encajen.",
+    "lead": "Desarrollamos software, automatizaciones y sistemas con inteligencia artificial para empresas, profesionales y personas con una idea por construir.",
+    "question": "¿Qué quieres resolver?",
+    "cta": "Hablar de esto",
+    "intents": {
+      "automate": {
+        "label": "Que una tarea se haga sola",
+        "p1": "Llega la información",
+        "p2": "Se ordena",
+        "p3": "Se procesa",
+        "p4": "La tarea queda hecha",
+        "desc": "Automatizamos los pasos que se repiten. Tú decides cuáles necesitan la aprobación de una persona."
+      },
+      "ai": {
+        "label": "Que la IA trabaje con mis datos",
+        "p1": "Tus documentos",
+        "p2": "Un modelo de IA",
+        "p3": "La revisión de una persona",
+        "p4": "Una respuesta útil",
+        "desc": "Usamos IA para leer, buscar, clasificar o responder. Si la información es privada, puede funcionar en tus propios equipos."
+      },
+      "connect": {
+        "label": "Que mis sistemas se entiendan",
+        "p1": "Lo que ya usas",
+        "p2": "Una conexión a medida",
+        "p3": "Datos en común",
+        "p4": "Todo en un lugar",
+        "desc": "Unimos programas que hoy funcionan por separado, sin obligarte a reemplazar los que te sirven."
+      },
+      "build": {
+        "label": "Convertir una idea en producto",
+        "p1": "La idea",
+        "p2": "Un prototipo",
+        "p3": "Pruebas con personas",
+        "p4": "El producto",
+        "desc": "Diseñamos y programamos sitios, apps, programas de escritorio y videojuegos, hasta publicarlos."
+      },
+      "start": {
+        "label": "Saber por dónde empezar",
+        "p1": "Cómo trabajas hoy",
+        "p2": "Lo que te frena",
+        "p3": "Las opciones",
+        "p4": "Un primer paso",
+        "desc": "Revisamos tu caso y te decimos qué conviene hacer primero. A veces no hace falta programar nada."
+      }
     }
   },
-  "projects": {
-    "title": "Proyectos",
-    "subtitle": "Sistemas que construimos",
-    "featuredLabel": "Caso principal",
-    "featuredDesc": "Nuestra ferretería tiene tres sistemas propios conectados entre sí. Es el mismo modelo que adaptamos a otros comercios.",
-    "posTitle": "Punto de venta",
-    "posDesc": "Cobra y controla el stock aunque se corte internet. Después actualiza la tienda.",
-    "shopTitle": "Tienda online",
-    "shopDesc": "Catálogo con precios y stock del local, carrito y seguimiento de pedidos.",
-    "deliveryTitle": "App de envíos",
-    "deliveryDesc": "Reparte los pedidos entre los cadetes, con mapa y control de cobros.",
-    "visitShop": "Visitar la tienda",
-    "moreTitle": "Otros productos",
-    "jfx": "Gestión comercial para pymes: ventas, stock, reportes y tickets en PDF. Funciona sin internet.",
-    "conidia": "Programa de escritorio para trabajar con varios agentes de IA a la vez y revisar lo que hace cada uno.",
-    "organyzer": "Tableros compartidos para equipos, con notas, tareas y tablas que se actualizan al instante. Se instala en el celular.",
-    "homegym": "App de entrenamiento en casa, sin publicidad y con ejercicios animados. Funciona sin internet.",
-    "linkCode": "Ver el código",
-    "linkApp": "Abrir la app",
-    "linkDownload": "Descargar para Android",
-    "linkAsk": "Pedir una demostración"
+  "method": {
+    "title": "Cómo trabajamos",
+    "listenTitle": "Escuchamos",
+    "listenDesc": "Queremos entender el problema antes de elegir una herramienta. Te preguntamos cómo lo resuelves hoy y qué te molesta.",
+    "tryTitle": "Probamos en pequeño",
+    "tryDesc": "Armamos una primera versión para que la uses. Con lo que nos digas, seguimos, cambiamos o paramos.",
+    "runTitle": "Lo dejamos andando",
+    "runDesc": "Te enseñamos a usarlo y acordamos contigo quién lo mantiene."
   },
-  "security": {
-    "title": "Seguridad",
-    "subtitle": "Cómo cuidamos los datos",
-    "permissionsTitle": "Permisos por rol",
-    "permissionsDesc": "Cada persona entra con su usuario. Un cajero o un cadete no tiene el mismo acceso que el dueño.",
-    "offlineTitle": "Copia local",
-    "offlineDesc": "El punto de venta guarda los datos en tu computadora, sigue cobrando sin conexión y permite hacer copias de seguridad.",
-    "privacyTitle": "IA según tus datos",
-    "privacyDesc": "Antes de usar IA definimos contigo qué información puede salir a un servicio externo y cuál tiene que quedarse en tus equipos."
+  "work": {
+    "title": "Ya hicimos",
+    "text": "un <ferrematica>sistema para una ferretería</ferrematica>, un <conidia>espacio de trabajo para agentes de IA</conidia>, unos <organyzer>tableros para equipos</organyzer> y un <neural>juego de lógica</neural>."
   },
   "contact": {
-    "title": "Contacto",
-    "subtitle": "Cuéntanos qué quieres resolver",
-    "desc": "Escríbenos a qué se dedica tu negocio y qué tarea te quita más tiempo. Con eso alcanza para empezar.",
+    "title": "Cuéntanos qué tienes en mente.",
+    "desc": "Con dos o tres líneas alcanza para empezar.",
     "button": "Escribir un email",
-    "mailSubject": "Consulta desde la web"
+    "mailSubject": "Consulta desde la web",
+    "assistant": "Preguntar al asistente"
   },
   "agent": {
     "title": "Iatech Sentinel",
@@ -106,7 +90,6 @@
     "rateLimit": "Demasiadas consultas. Intenta en {seconds} segundos."
   },
   "footer": {
-    "tagline": "Software y automatización para comercios y pymes.",
-    "rights": "Todos los derechos reservados."
+    "place": "Santa Fe, Argentina"
   }
 }
