@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import {
-  Server,
   GitBranch,
   Code2,
   MessageSquare,
@@ -12,13 +11,6 @@ import {
 } from "lucide-react";
 
 const SERVICES = [
-  {
-    id: "aiLocal",
-    icon: Server,
-    border: "hover:border-[#00f5d4]/30",
-    iconBg: "bg-[#00f5d4]/10",
-    iconColor: "text-[#00f5d4]",
-  },
   {
     id: "automation",
     icon: GitBranch,
@@ -84,7 +76,7 @@ export default function Services({
         </div>
 
         {/* Bento Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4">
           {SERVICES.map((svc, i) => {
             const Icon = svc.icon;
             const cardClass = `group glass ${svc.border} glass-hover p-6 h-full transition-all duration-300 cursor-pointer`;
@@ -110,6 +102,7 @@ export default function Services({
             return (
               <motion.div
                 key={svc.id}
+                className={i < 3 ? "lg:col-span-2" : i === 4 ? "sm:col-span-2 lg:col-span-3" : "lg:col-span-3"}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

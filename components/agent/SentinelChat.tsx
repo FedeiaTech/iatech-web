@@ -18,7 +18,6 @@ const SKILL_PROMPTS: Record<string, string> = {
   roi: "Quiero calcular el ROI de automatizar mis procesos manuales.",
   stack: "Necesito recomendación de stack tecnológico según mis prioridades.",
   lead: "Me interesa una consulta técnica con IA Tech.",
-  aiLocal: "Quiero saber más sobre implementación de IA local.",
   products: "Quiero convertir una idea en un producto.",
   automation: "Quiero automatizar tareas de mi negocio.",
   software: "Necesito desarrollo de software a medida.",
@@ -187,7 +186,7 @@ export default function SentinelChat({
                   </div>
                   <div className="text-white font-medium mb-2">{t("title")}</div>
                   <p className="text-gray-600 text-sm max-w-xs mx-auto">
-                    Experto en automatización, IA local y desarrollo de software. ¿En qué puedo ayudarte?
+                    Experto en automatización, inteligencia artificial y desarrollo de software. ¿En qué puedo ayudarte?
                   </p>
                   <div className="mt-6 space-y-2">
                     {QUICK_PROMPTS.map((prompt) => (

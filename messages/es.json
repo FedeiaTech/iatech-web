@@ -29,18 +29,14 @@
       "line2": "→ Conectar sistemas entre sí",
       "line3": "→ Sumar inteligencia artificial",
       "line4": "→ Crear sitios, apps y programas",
-      "line5": "✓ Primero entendemos qué necesitas",
-      "line6": "✓ Después definimos la propuesta contigo",
+      "line5": "✓ Entendemos qué necesitas",
+      "line6": "✓ Definimos la propuesta contigo",
       "final": "¿Qué quieres resolver?"
     }
   },
   "services": {
     "title": "Servicios",
     "subtitle": "Qué podemos hacer por ti",
-    "aiLocal": {
-      "title": "IA en tus equipos",
-      "desc": "Modelos de inteligencia artificial que funcionan en tus propias computadoras, para información que no debe salir de ahí."
-    },
     "automation": {
       "title": "Automatización",
       "desc": "Tareas repetitivas que se hacen solas y sistemas que comparten datos entre sí."

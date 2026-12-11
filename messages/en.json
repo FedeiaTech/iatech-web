@@ -29,18 +29,14 @@
       "line2": "→ Connect separate systems",
       "line3": "→ Add artificial intelligence",
       "line4": "→ Build sites, apps and programs",
-      "line5": "✓ First we learn what you need",
-      "line6": "✓ Then we shape the proposal with you",
+      "line5": "✓ We learn what you need",
+      "line6": "✓ We shape the proposal with you",
       "final": "What do you want to solve?"
     }
   },
   "services": {
     "title": "Services",
     "subtitle": "What we can do for you",
-    "aiLocal": {
-      "title": "AI on your machines",
-      "desc": "Artificial intelligence models that run on your own computers, for information that should stay there."
-    },
     "automation": {
       "title": "Automation",
       "desc": "Repetitive tasks that run on their own and systems that share data."
