@@ -14,37 +14,48 @@
     "lead": "Consulta inicial"
   },
   "hero": {
-    "badge": "Sistemas Autónomos",
+    "badge": "Software e inteligencia artificial",
     "title": "Automatización con Propósito",
-    "subtitle": "Transformamos infraestructura manual en sistemas autónomos. IA Local, workflows inteligentes y software que escala con tu negocio.",
+    "subtitle": "Creamos software, automatizaciones y herramientas con inteligencia artificial, pensadas para lo que cada persona o empresa necesita.",
     "cta": "Iniciar consulta",
-    "ctaSecondary": "Ver proyectos",
-    "trust1": "IA local o en la nube",
-    "trust2": "Software a medida",
-    "trust3": "Español e inglés"
+    "ctaSecondary": "Ver qué hacemos",
+    "trust1": "Software a medida",
+    "trust2": "Propuesta según tu caso",
+    "trust3": "Español e inglés",
+    "terminal": {
+      "window": "ia tech",
+      "cmd": "$ iatech --ayuda",
+      "line1": "→ Automatizar tareas repetitivas",
+      "line2": "→ Conectar sistemas entre sí",
+      "line3": "→ Sumar inteligencia artificial",
+      "line4": "→ Crear sitios, apps y programas",
+      "line5": "✓ Primero entendemos qué necesitas",
+      "line6": "✓ Después definimos la propuesta contigo",
+      "final": "¿Qué quieres resolver?"
+    }
   },
   "services": {
     "title": "Servicios",
-    "subtitle": "Soluciones técnicas para operaciones que escalan.",
+    "subtitle": "Qué podemos hacer por ti",
     "aiLocal": {
-      "title": "AI Local Deployment",
-      "desc": "Modelos de lenguaje que funcionan en tu propia infraestructura, para trabajar con información que no puede salir de ella."
+      "title": "IA en tus equipos",
+      "desc": "Modelos de inteligencia artificial que funcionan en tus propias computadoras, para información que no debe salir de ahí."
     },
     "automation": {
-      "title": "Workflow Automation",
-      "desc": "Integración de n8n y APIs para conectar sistemas dispares. Lo que parece imposible, sistematizado."
+      "title": "Automatización",
+      "desc": "Tareas repetitivas que se hacen solas y sistemas que comparten datos entre sí."
     },
     "software": {
       "title": "Software a medida",
       "desc": "Sitios web, apps y programas de escritorio hechos para tu forma de trabajar."
     },
     "consulting": {
-      "title": "Consultoría Técnica",
-      "desc": "Evaluación de stack, arquitectura de agentes y hoja de ruta de implementación de IA."
+      "title": "Consultoría técnica",
+      "desc": "Analizamos tu caso y te decimos qué conviene hacer, y qué no, antes de invertir."
     },
     "security": {
-      "title": "Seguridad & Soberanía",
-      "desc": "Permisos, copias de seguridad y control sobre qué datos salen de tu organización."
+      "title": "Seguridad de datos",
+      "desc": "Permisos, copias de seguridad y control sobre quién accede a tu información."
     },
     "cta": "Consultar",
     "products": {
@@ -67,15 +78,19 @@
   "security": {
     "title": "Seguridad",
     "subtitle": "Practicamos lo que predicamos.",
-    "intro": "Las mismas medidas que usamos en este sitio y en los sistemas que desarrollamos.",
-    "headersTitle": "Cabeceras de seguridad",
-    "headersDesc": "CSP, HSTS y bloqueo de marcos en cada página de este sitio.",
+    "intro": "Medidas que ya aplicamos, y dónde puedes encontrarlas.",
+    "headersTitle": "Conexión protegida",
+    "headersDesc": "Este sitio exige conexión cifrada y no puede insertarse en páginas ajenas.",
     "dataTitle": "Permisos por rol",
-    "dataDesc": "Cada persona accede según su función.",
-    "localTitle": "IA local cuando hace falta",
-    "localDesc": "Si los datos son sensibles, el modelo puede funcionar en tus equipos.",
-    "rateTitle": "Límite de uso",
-    "rateDesc": "Frenamos el abuso automático de los servicios públicos."
+    "dataDesc": "Cada persona ve solo lo que le corresponde a su función.",
+    "headersWhere": "ESTE SITIO",
+    "dataWhere": "FERREMÁTICA",
+    "backupTitle": "Copias de seguridad",
+    "backupDesc": "El sistema de gestión incluye respaldo de los datos.",
+    "backupWhere": "FERREMÁTICA",
+    "trackingTitle": "Sin rastreadores",
+    "trackingDesc": "No usamos analítica ni publicidad de terceros en esta página.",
+    "trackingWhere": "ESTE SITIO"
   },
   "agent": {
     "title": "Iatech Sentinel",

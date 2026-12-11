@@ -19,13 +19,13 @@ const FEATURES = [
   },
   {
     icon: Server,
-    id: "local",
+    id: "backup",
     color: "text-sky-400",
     bg: "bg-sky-400/10",
   },
   {
     icon: Zap,
-    id: "rate",
+    id: "tracking",
     color: "text-[#00f5d4]",
     bg: "bg-[#00f5d4]/10",
   },
@@ -71,9 +71,6 @@ export default function SecuritySection() {
                 iatech security
               </span>
             </div>
-            <span className="text-[#00e676] text-xs font-mono font-semibold px-2 py-0.5 bg-[#00e676]/10 border border-[#00e676]/25">
-              OK
-            </span>
           </div>
 
           {/* Scanning energy line */}
@@ -82,7 +79,7 @@ export default function SecuritySection() {
           {/* Audit body */}
           <div className="p-4 sm:p-6 font-mono text-sm space-y-2.5">
             <div className="text-gray-500 text-xs mb-1">
-              $ iatech security --list
+              $ iatech {t("title").toLowerCase()}
             </div>
 
             {FEATURES.map((feat, i) => {
@@ -109,7 +106,7 @@ export default function SecuritySection() {
                     </div>
                   </div>
                   <span className="text-[10px] font-mono text-[#00e676] border border-[#00e676]/25 px-1.5 py-0.5 shrink-0 tracking-wider">
-                    OK
+                    {t(`${feat.id}Where`)}
                   </span>
                 </motion.div>
               );

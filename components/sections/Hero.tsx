@@ -6,47 +6,46 @@ import { useTranslations } from "next-intl";
 import { Bot, ArrowRight, ChevronRight } from "lucide-react";
 
 const TERMINAL_LINES = [
-  { text: "$ iatech deploy --service automation-engine", delay: 0, type: "cmd" },
-  { text: "→ Initializing autonomous pipeline...", delay: 600, type: "info" },
-  { text: "→ Loading AI models (local)...", delay: 1200, type: "info" },
-  { text: "→ Connecting n8n workflows...", delay: 1800, type: "info" },
-  { text: "✓ Workflow automation: ACTIVE", delay: 2400, type: "success" },
-  { text: "✓ AI Local inference: READY", delay: 2800, type: "success" },
-  { text: "✓ Custom software: READY", delay: 3200, type: "success" },
-  { text: "─────────────────────────────────", delay: 3600, type: "divider" },
-  { text: "System ready. 0 manual tasks pending.", delay: 4000, type: "final" },
-];
+  { id: "cmd", delay: 0, type: "cmd" },
+  { id: "line1", delay: 600, type: "info" },
+  { id: "line2", delay: 1100, type: "info" },
+  { id: "line3", delay: 1600, type: "info" },
+  { id: "line4", delay: 2100, type: "info" },
+  { id: "line5", delay: 2700, type: "success" },
+  { id: "line6", delay: 3200, type: "success" },
+  { id: "final", delay: 3900, type: "final" },
+] as const;
 
 function TerminalLine({
-  line,
+  type,
+  text,
   visible,
 }: {
-  line: (typeof TERMINAL_LINES)[0];
+  type: (typeof TERMINAL_LINES)[number]["type"];
+  text: string;
   visible: boolean;
 }) {
   const colors: Record<string, string> = {
     cmd: "text-white",
-    info: "text-gray-400",
+    info: "text-gray-300",
     success: "text-[#00f5d4]",
-    divider: "text-gray-700",
     final: "text-[#00e676] font-medium",
   };
-
-  if (!visible) return null;
 
   return (
     <motion.div
       initial={{ opacity: 0, x: -4 }}
-      animate={{ opacity: 1, x: 0 }}
+      animate={visible ? { opacity: 1, x: 0 } : { opacity: 0, x: -4 }}
       transition={{ duration: 0.2 }}
-      className={`font-mono text-xs sm:text-sm leading-6 ${colors[line.type]}`}
+      className={`font-mono text-xs sm:text-sm leading-6 ${colors[type]}`}
     >
-      {line.text}
+      {text}
     </motion.div>
   );
 }
 
 function Terminal() {
+  const t = useTranslations("hero.terminal");
   const [visibleLines, setVisibleLines] = useState<number[]>([]);
 
   useEffect(() => {
@@ -61,15 +60,16 @@ function Terminal() {
       {/* Terminal title bar */}
       <div className="flex items-center gap-2 px-4 py-3 border-b border-white/[0.06] bg-white/[0.02]">
         <span className="text-gray-400 text-xs font-mono">
-          iatech-deploy — bash
+          {t("window")}
         </span>
       </div>
       {/* Terminal body */}
       <div className="p-4 sm:p-6 space-y-1 min-h-[200px]">
         {TERMINAL_LINES.map((line, i) => (
           <TerminalLine
-            key={i}
-            line={line}
+            key={line.id}
+            type={line.type}
+            text={t(line.id)}
             visible={visibleLines.includes(i)}
           />
         ))}
@@ -127,7 +127,7 @@ export default function Hero({
                   {t("cta")}
                 </button>
                 <a
-                  href="#lab"
+                  href="#services"
                   className="btn btn-line flex items-center justify-center gap-2 px-7 py-3.5 text-gray-200 font-medium"
                 >
                   {t("ctaSecondary")}

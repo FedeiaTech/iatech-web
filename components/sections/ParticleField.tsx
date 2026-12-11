@@ -4,7 +4,7 @@ import { useRef, useMemo } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import * as THREE from "three";
 
-function Particles({ count = 800 }: { count?: number }) {
+function Particles({ count = 450 }: { count?: number }) {
   const mesh = useRef<THREE.Points>(null);
 
   const { positions, colors } = useMemo(() => {
@@ -48,7 +48,7 @@ function Particles({ count = 800 }: { count?: number }) {
         size={0.04}
         vertexColors
         transparent
-        opacity={0.6}
+        opacity={0.35}
         sizeAttenuation
       />
     </points>

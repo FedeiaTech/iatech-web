@@ -14,37 +14,48 @@
     "lead": "First consultation"
   },
   "hero": {
-    "badge": "Autonomous Systems",
+    "badge": "Software and artificial intelligence",
     "title": "Automation with Purpose",
-    "subtitle": "We transform manual infrastructure into autonomous systems. Local AI, intelligent workflows and software that scales with your business.",
+    "subtitle": "We build software, automations and AI tools around what each person or company needs.",
     "cta": "Start consultation",
-    "ctaSecondary": "View projects",
-    "trust1": "Local or cloud AI",
-    "trust2": "Custom software",
-    "trust3": "English and Spanish"
+    "ctaSecondary": "See what we do",
+    "trust1": "Custom software",
+    "trust2": "A proposal for your case",
+    "trust3": "English and Spanish",
+    "terminal": {
+      "window": "ia tech",
+      "cmd": "$ iatech --help",
+      "line1": "→ Automate repetitive tasks",
+      "line2": "→ Connect separate systems",
+      "line3": "→ Add artificial intelligence",
+      "line4": "→ Build sites, apps and programs",
+      "line5": "✓ First we learn what you need",
+      "line6": "✓ Then we shape the proposal with you",
+      "final": "What do you want to solve?"
+    }
   },
   "services": {
     "title": "Services",
-    "subtitle": "Technical solutions for operations that scale.",
+    "subtitle": "What we can do for you",
     "aiLocal": {
-      "title": "AI Local Deployment",
-      "desc": "Language models that run on your own infrastructure, for information that cannot leave it."
+      "title": "AI on your machines",
+      "desc": "Artificial intelligence models that run on your own computers, for information that should stay there."
     },
     "automation": {
-      "title": "Workflow Automation",
-      "desc": "n8n and API integration to connect disparate systems. What seems impossible, systematized."
+      "title": "Automation",
+      "desc": "Repetitive tasks that run on their own and systems that share data."
     },
     "software": {
       "title": "Custom software",
       "desc": "Websites, apps and desktop programs made for the way you work."
     },
     "consulting": {
-      "title": "Technical Consulting",
-      "desc": "Stack evaluation, agent architecture and AI implementation roadmap."
+      "title": "Technical consulting",
+      "desc": "We look at your case and tell you what is worth doing, and what is not, before you invest."
     },
     "security": {
-      "title": "Security & Sovereignty",
-      "desc": "Permissions, backups and control over which data leaves your organization."
+      "title": "Data security",
+      "desc": "Permissions, backups and control over who can access your information."
     },
     "cta": "Ask about this",
     "products": {
@@ -67,15 +78,19 @@
   "security": {
     "title": "Security",
     "subtitle": "We practice what we preach.",
-    "intro": "The same measures we use on this site and in the systems we build.",
-    "headersTitle": "Security headers",
-    "headersDesc": "CSP, HSTS and frame blocking on every page of this site.",
+    "intro": "Measures we already apply, and where to find them.",
+    "headersTitle": "Protected connection",
+    "headersDesc": "This site requires an encrypted connection and cannot be embedded in other pages.",
     "dataTitle": "Permissions by role",
-    "dataDesc": "Each person gets access according to their job.",
-    "localTitle": "Local AI when needed",
-    "localDesc": "If the data is sensitive, the model can run on your machines.",
-    "rateTitle": "Usage limits",
-    "rateDesc": "We slow down automated abuse of public services."
+    "dataDesc": "Each person sees only what their job requires.",
+    "headersWhere": "THIS SITE",
+    "dataWhere": "FERREMÁTICA",
+    "backupTitle": "Backups",
+    "backupDesc": "The management system includes data backup.",
+    "backupWhere": "FERREMÁTICA",
+    "trackingTitle": "No trackers",
+    "trackingDesc": "This page uses no third-party analytics or advertising.",
+    "trackingWhere": "THIS SITE"
   },
   "agent": {
     "title": "Iatech Sentinel",
