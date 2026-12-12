@@ -21,9 +21,9 @@
   "hero": {
     "badge": "Software and artificial intelligence",
     "title": "Automation with Purpose",
-    "subtitle": "We build software, automations and AI tools around what each person or company needs.",
+    "subtitle": "We build software, automations and tools around what each person and company needs.",
     "cta": "Start consultation",
-    "ctaSecondary": "See what we do",
+    "ctaSecondary": "Latest work",
     "trust1": "Custom software",
     "trust2": "A proposal for your case",
     "trust3": "English and Spanish",
@@ -72,6 +72,7 @@
     "automation": "Automation",
     "tools": "Tools",
     "view": "View project",
+    "more": "See more on GitHub",
     "ferrematica": "Connected point of sale, online store and deliveries for a hardware store.",
     "conidia": "Workspace for using several AI agents at once.",
     "spritelab": "Frame and grid editor that turns video into sprite sheets."
@@ -110,7 +111,7 @@
   },
   "meta": {
     "title": "IATech | Custom software, automation and AI",
-    "description": "IATech builds custom software, automations and AI tools for people and companies. Each proposal is shaped around the case."
+    "description": "IATech builds custom software, automations and tools for people and companies. Each proposal is shaped around the case."
   },
   "common": {
     "skip": "Skip to content",

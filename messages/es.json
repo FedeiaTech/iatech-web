@@ -21,9 +21,9 @@
   "hero": {
     "badge": "Software e inteligencia artificial",
     "title": "Automatización con Propósito",
-    "subtitle": "Creamos software, automatizaciones y herramientas con inteligencia artificial, pensadas para lo que cada persona o empresa necesita.",
+    "subtitle": "Creamos software, automatizaciones y herramientas pensadas para lo que cada persona y empresa necesita.",
     "cta": "Iniciar consulta",
-    "ctaSecondary": "Ver qué hacemos",
+    "ctaSecondary": "Últimos desarrollos",
     "trust1": "Software a medida",
     "trust2": "Propuesta según tu caso",
     "trust3": "Español e inglés",
@@ -72,6 +72,7 @@
     "automation": "Automatización",
     "tools": "Herramientas",
     "view": "Ver proyecto",
+    "more": "Ver más en GitHub",
     "ferrematica": "Punto de venta, tienda online y envíos conectados para una ferretería.",
     "conidia": "Espacio de trabajo para usar varios agentes de IA a la vez.",
     "spritelab": "Editor de frames y grilla que convierte videos en sprite sheets."
@@ -110,7 +111,7 @@
   },
   "meta": {
     "title": "IATech | Software a medida, automatización e IA",
-    "description": "IATech crea software a medida, automatizaciones y herramientas con inteligencia artificial para personas y empresas. Cada propuesta se define según el caso."
+    "description": "IATech crea software a medida, automatizaciones y herramientas para personas y empresas. Cada propuesta se define según el caso."
   },
   "common": {
     "skip": "Saltar al contenido",

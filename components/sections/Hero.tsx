@@ -106,8 +106,6 @@ export default function Hero({
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.1] mb-6">
-                <span className="gradient-text-cyan">IATech:</span>
-                <br />
                 {t("title")}
               </h1>
 
@@ -124,7 +122,7 @@ export default function Hero({
                   {t("cta")}
                 </button>
                 <a
-                  href="#services"
+                  href="#lab"
                   className="btn btn-line flex items-center justify-center gap-2 px-7 py-3.5 text-gray-200 font-medium"
                 >
                   {t("ctaSecondary")}

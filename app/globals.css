@@ -189,14 +189,13 @@
   transform: translate(calc(var(--mx) * var(--d, 6px) * 2), calc(var(--my) * var(--d, 6px) * 2));
   transition: transform 0.4s ease-out;
 }
-.lab-flow {
-  stroke-dashoffset: 0;
+.lab-photo {
+  inset: -12px;
+  filter: saturate(0.9) brightness(0.85);
+  transition: transform 0.4s ease-out, filter 0.4s;
 }
-@keyframes lab-flow {
-  to { stroke-dashoffset: -22; }
-}
-.lab-banner:hover .lab-flow {
-  animation: lab-flow 1.2s linear infinite;
+.lab-banner:hover .lab-photo {
+  filter: saturate(1) brightness(1);
 }
 .lab-link {
   transition: stroke-opacity 0.3s;
@@ -204,9 +203,7 @@
 .lab-banner:hover .lab-link {
   stroke-opacity: 0.6;
 }
-.lab-crop {
-  transition: x 0.15s ease-out;
-}
+
 
 /* Terminal cursor blink */
 @keyframes blink {
@@ -314,12 +311,8 @@
     transition: none;
   }
   .lab-layer,
-  .lab-crop,
   .lab-link {
     transform: none;
     transition: none;
-  }
-  .lab-banner:hover .lab-flow {
-    animation: none;
   }
 }

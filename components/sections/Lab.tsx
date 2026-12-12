@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
-import { ExternalLink, Cpu, Workflow, Wrench } from "lucide-react";
+import { ArrowRight, ExternalLink, Cpu, Workflow, Wrench } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import LabBanner from "@/components/sections/LabBanner";
 
@@ -170,6 +170,17 @@ export default function Lab() {
             );
           })}
           </div>
+        <div className="mt-8 flex justify-center">
+          <a
+            href="https://github.com/FedeiaTech"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-line flex items-center justify-center gap-2 px-7 py-3.5 text-gray-200 font-medium"
+          >
+            {t("more")}
+            <ArrowRight size={16} />
+          </a>
+        </div>
           </div>
           </div>
         </div>
