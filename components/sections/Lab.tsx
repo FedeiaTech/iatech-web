@@ -5,33 +5,31 @@ import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { ExternalLink, Cpu, Workflow, Wrench } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import LabBanner from "@/components/sections/LabBanner";
 
 const PROJECTS = [
   {
-    id: "ferrematica",
+    id: "ferrematica" as const,
     title: "Ferremática",
     tags: ["automation"],
     icon: Workflow,
     color: "text-[#00f5d4]",
-    bg: "bg-[#00f5d4]/10",
     href: "https://ferrematica.vercel.app",
   },
   {
-    id: "conidia",
+    id: "conidia" as const,
     title: "Conidia",
     tags: ["ai"],
     icon: Cpu,
     color: "text-sky-400",
-    bg: "bg-sky-400/10",
     href: "https://github.com/FedeiaTech/conidia",
   },
   {
-    id: "spritelab",
+    id: "spritelab" as const,
     title: "Sprite Lab",
     tags: ["tools"],
     icon: Wrench,
     color: "text-[#00e676]",
-    bg: "bg-[#00e676]/10",
     href: "https://github.com/FedeiaTech/SpriteLab",
   },
 ];
@@ -124,12 +122,16 @@ export default function Lab() {
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.3, delay: i * 0.06 }}
               >
-                <div className="glass glass-hover p-6 h-full flex flex-col">
-                  <div className="flex items-start justify-between mb-4">
-                    <div className={`w-10 h-10 ${project.bg} flex items-center justify-center`}>
+                <div className="glass glass-hover h-full flex flex-col overflow-hidden">
+                  <div className="relative">
+                    <LabBanner id={project.id} />
+                    <div
+                      className="pointer-events-none absolute top-3 left-3 w-10 h-10 bg-[#080808]/80 backdrop-blur-sm border border-white/[0.08] flex items-center justify-center"
+                    >
                       <Icon size={20} className={project.color} />
                     </div>
                   </div>
+                  <div className="p-6 flex-1 flex flex-col">
 
                   <h3 className="text-white font-semibold text-lg mb-2">
                     {project.title}
@@ -161,6 +163,7 @@ export default function Lab() {
                         <ExternalLink size={14} />
                       </a>
                     </div>
+                  </div>
                   </div>
                 </div>
               </motion.div>

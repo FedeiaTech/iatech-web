@@ -180,6 +180,33 @@
 .energy-bracket {
   animation: energy-bracket 3s ease-in-out infinite;
 }
+/* Lab card banners: light pointer parallax, data flow only while hovered */
+.lab-banner {
+  --mx: 0;
+  --my: 0;
+}
+.lab-layer {
+  transform: translate(calc(var(--mx) * var(--d, 6px) * 2), calc(var(--my) * var(--d, 6px) * 2));
+  transition: transform 0.4s ease-out;
+}
+.lab-flow {
+  stroke-dashoffset: 0;
+}
+@keyframes lab-flow {
+  to { stroke-dashoffset: -22; }
+}
+.lab-banner:hover .lab-flow {
+  animation: lab-flow 1.2s linear infinite;
+}
+.lab-link {
+  transition: stroke-opacity 0.3s;
+}
+.lab-banner:hover .lab-link {
+  stroke-opacity: 0.6;
+}
+.lab-crop {
+  transition: x 0.15s ease-out;
+}
 
 /* Terminal cursor blink */
 @keyframes blink {
@@ -285,5 +312,14 @@
   }
   .btn {
     transition: none;
+  }
+  .lab-layer,
+  .lab-crop,
+  .lab-link {
+    transform: none;
+    transition: none;
+  }
+  .lab-banner:hover .lab-flow {
+    animation: none;
   }
 }
